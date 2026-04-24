@@ -1,0 +1,25 @@
+{
+  "method": "grid_search",
+  "original_accuracy": 0.58,
+  "optimized_accuracy": 0.64,
+  "original_weights": {
+    "pitching": 0.05,
+    "batting": 0.05,
+    "bullpen": 0.05,
+    "matchups": 0.35,
+    "situational": 0.35,
+    "advanced": 0.05,
+    "injury": 0.03,
+    "momentum": 0.02
+  },
+  "optimized_weights": {
+    "pitching": 0.05,
+    "batting": 0.05,
+    "bullpen": 0.25,
+    "matchups": 0.2,
+    "situational": 0.4,
+    "advanced": 0.05
+  },
+  "improvement": 0.06000000000000005,
+  "iterations": 1001
+}

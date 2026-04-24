@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-04-07T19:32:25.888447",
+  "games_tested": 50,
+  "overall_accuracy": 0.54,
+  "calibration_error": 0.4920697721997456,
+  "brier_score": 0.24390604817133427,
+  "pnl_roi": 3.0909090909090864,
+  "optimization_improvement": 0.16000000000000003,
+  "high_conf_accuracy": 0,
+  "has_edge": false,
+  "is_profitable": true
+}

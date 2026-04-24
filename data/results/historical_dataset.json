@@ -1,0 +1,1075 @@
+{
+  "games": [
+    {
+      "game_id": "mlb_20251208_CIN_BOS",
+      "date": "2025-12-08",
+      "away_team": "CIN",
+      "home_team": "BOS",
+      "away_score": 6,
+      "home_score": 7,
+      "winner": "home",
+      "total_runs": 13,
+      "away_starter": {
+        "name": "Pitcher CIN",
+        "team": "CIN",
+        "era": 2.64,
+        "fip": 2.71,
+        "xfip": 2.96,
+        "xera": 2.5,
+        "whip": 1.07,
+        "k9": 9.0,
+        "bb9": 2.5,
+        "last5_era": 2.86,
+        "gb_pct": 0.404
+      },
+      "home_starter": {
+        "name": "Pitcher BOS",
+        "team": "BOS",
+        "era": 3.25,
+        "fip": 3.41,
+        "xfip": 3.27,
+        "xera": 3.14,
+        "whip": 1.16,
+        "k9": 9.1,
+        "bb9": 2.5,
+        "last5_era": 3.77,
+        "gb_pct": 0.521
+      },
+      "away_batting": {
+        "team": "CIN",
+        "team_ops": 0.84,
+        "avg": 0.416,
+        "obp": 0.543,
+        "slg": 0.325,
+        "wrc_plus": 122,
+        "k_pct": 0.186,
+        "bb_pct": 0.093,
+        "hard_hit_pct": 0.36,
+        "runs_per_game": 4.0,
+        "last10_record": "8-13",
+        "xwoba": 0.321,
+        "xba": 0.235
+      },
+      "home_batting": {
+        "team": "BOS",
+        "team_ops": 0.767,
+        "avg": 0.374,
+        "obp": 0.525,
+        "slg": 0.218,
+        "wrc_plus": 107,
+        "k_pct": 0.178,
+        "bb_pct": 0.081,
+        "hard_hit_pct": 0.373,
+        "runs_per_game": 3.46,
+        "last10_record": "12-7",
+        "xwoba": 0.357,
+        "xba": 0.243
+      },
+      "away_bullpen": {
+        "era": 3.7,
+        "whip": 1.09,
+        "k9": 8.5,
+        "blown_saves": 5
+      },
+      "home_bullpen": {
+        "era": 3.53,
+        "whip": 1.07,
+        "k9": 9.3,
+        "blown_saves": 6
+      },
+      "away_injuries": {
+        "missing_war5_plus": 0,
+        "missing_starter": false,
+        "missing_catcher": false,
+        "depth_rating": 9,
+        "injury_trend": 0.45825359590069836
+      },
+      "home_injuries": {
+        "missing_war5_plus": 0,
+        "missing_starter": false,
+        "missing_catcher": false,
+        "depth_rating": 10,
+        "injury_trend": 0.37632391686662636
+      },
+      "away_momentum": {
+        "last10_record": "4-6",
+        "current_streak": 2,
+        "vs_sos_trend": 0.6857038403796192,
+        "hot_players_count": 0
+      },
+      "home_momentum": {
+        "last10_record": "4-6",
+        "current_streak": -3,
+        "vs_sos_trend": 0.6100916015424287,
+        "hot_players_count": 3
+      },
+      "park_factor": 1.07,
+      "home_record": "13-9",
+      "away_record": "18-13"
+    },
+    {
+      "game_id": "mlb_20251209_SEA_MIL",
+      "date": "2025-12-09",
+      "away_team": "SEA",
+      "home_team": "MIL",
+      "away_score": 4,
+      "home_score": 5,
+      "winner": "home",
+      "total_runs": 9,
+      "away_starter": {
+        "name": "Pitcher SEA",
+        "team": "SEA",
+        "era": 3.63,
+        "fip": 3.64,
+        "xfip": 3.89,
+        "xera": 3.61,
+        "whip": 1.22,
+        "k9": 10.1,
+        "bb9": 2.8,
+        "last5_era": 3.39,
+        "gb_pct": 0.433
+      },
+      "home_starter": {
+        "name": "Pitcher MIL",
+        "team": "MIL",
+        "era": 5.76,
+        "fip": 5.83,
+        "xfip": 5.79,
+        "xera": 5.92,
+        "whip": 1.54,
+        "k9": 8.8,
+        "bb9": 3.3,
+        "last5_era": 5.36,
+        "gb_pct": 0.41
+      },
+      "away_batting": {
+        "team": "SEA",
+        "team_ops": 0.78,
+        "avg": 0.351,
+        "obp": 0.51,
+        "slg": 0.272,
+        "wrc_plus": 103,
+        "k_pct": 0.191,
+        "bb_pct": 0.068,
+        "hard_hit_pct": 0.404,
+        "runs_per_game": 3.54,
+        "last10_record": "9-10",
+        "xwoba": 0.363,
+        "xba": 0.253
+      },
+      "home_batting": {
+        "team": "MIL",
+        "team_ops": 0.685,
+        "avg": 0.349,
+        "obp": 0.455,
+        "slg": 0.253,
+        "wrc_plus": 96,
+        "k_pct": 0.246,
+        "bb_pct": 0.079,
+        "hard_hit_pct": 0.414,
+        "runs_per_game": 3.12,
+        "last10_record": "17-9",
+        "xwoba": 0.34,
+        "xba": 0.279
+      },
+      "away_bullpen": {
+        "era": 3.83,
+        "whip": 1.11,
+        "k9": 10.2,
+        "blown_saves": 2
+      },
+      "home_bullpen": {
+        "era": 3.4,
+        "whip": 1.05,
+        "k9": 9.9,
+        "blown_saves": 4
+      },
+      "away_injuries": {
+        "missing_war5_plus": 1,
+        "missing_starter": false,
+        "missing_catcher": false,
+        "depth_rating": 5,
+        "injury_trend": -0.5182568151055338
+      },
+      "home_injuries": {
+        "missing_war5_plus": 0,
+        "missing_starter": false,
+        "missing_catcher": false,
+        "depth_rating": 10,
+        "injury_trend": -0.02801907336677245
+      },
+      "away_momentum": {
+        "last10_record": "3-7",
+        "current_streak": 5,
+        "vs_sos_trend": 0.5316688586139755,
+        "hot_players_count": 1
+      },
+      "home_momentum": {
+        "last10_record": "8-2",
+        "current_streak": 4,
+        "vs_sos_trend": 0.8936973594099817,
+        "hot_players_count": 1
+      },
+      "park_factor": 1.04,
+      "home_record": "16-9",
+      "away_record": "12-12"
+    },
+    {
+      "game_id": "mlb_20251210_MIL_CIN",
+      "date": "2025-12-10",
+      "away_team": "MIL",
+      "home_team": "CIN",
+      "away_score": 4,
+      "home_score": 5,
+      "winner": "home",
+      "total_runs": 9,
+      "away_starter": {
+        "name": "Pitcher MIL",
+        "team": "MIL",
+        "era": 3.95,
+        "fip": 3.77,
+        "xfip": 4.0,
+        "xera": 3.98,
+        "whip": 1.27,
+        "k9": 9.3,
+        "bb9": 2.3,
+        "last5_era": 3.77,
+        "gb_pct": 0.401
+      },
+      "home_starter": {
+        "name": "Pitcher CIN",
+        "team": "CIN",
+        "era": 4.03,
+        "fip": 4.09,
+        "xfip": 4.05,
+        "xera": 3.94,
+        "whip": 1.28,
+        "k9": 9.8,
+        "bb9": 2.6,
+        "last5_era": 4.48,
+        "gb_pct": 0.481
+      },
+      "away_batting": {
+        "team": "MIL",
+        "team_ops": 0.746,
+        "avg": 0.363,
+        "obp": 0.49,
+        "slg": 0.236,
+        "wrc_plus": 100,
+        "k_pct": 0.225,
+        "bb_pct": 0.088,
+        "hard_hit_pct": 0.385,
+        "runs_per_game": 2.98,
+        "last10_record": "8-7",
+        "xwoba": 0.351,
+        "xba": 0.287
+      },
+      "home_batting": {
+        "team": "CIN",
+        "team_ops": 0.693,
+        "avg": 0.355,
+        "obp": 0.471,
+        "slg": 0.245,
+        "wrc_plus": 94,
+        "k_pct": 0.216,
+        "bb_pct": 0.06,
+        "hard_hit_pct": 0.358,
+        "runs_per_game": 3.47,
+        "last10_record": "16-7",
+        "xwoba": 0.394,
+        "xba": 0.277
+      },
+      "away_bullpen": {
+        "era": 4.07,
+        "whip": 1.15,
+        "k9": 11.8,
+        "blown_saves": 3
+      },
+      "home_bullpen": {
+        "era": 4.08,
+        "whip": 1.15,
+        "k9": 10.5,
+        "blown_saves": 6
+      },
+      "away_injuries": {
+        "missing_war5_plus": 1,
+        "missing_starter": false,
+        "missing_catcher": false,
+        "depth_rating": 8,
+        "injury_trend": -0.4695938836556961
+      },
+      "home_injuries": {
+        "missing_war5_plus": 1,
+        "missing_starter": false,
+        "missing_catcher": false,
+        "depth_rating": 8,
+        "injury_trend": 0.39318300720032506
+      },
+      "away_momentum": {
+        "last10_record": "8-2",
+        "current_streak": 5,
+        "vs_sos_trend": 0.32374262390149044,
+        "hot_players_count": 3
+      },
+      "home_momentum": {
+        "last10_record": "4-6",
+        "current_streak": 0,
+        "vs_sos_trend": -0.4065843490108716,
+        "hot_players_count": 0
+      },
+      "park_factor": 1.04,
+      "home_record": "17-13",
+      "away_record": "16-14"
+    },
+    {
+      "game_id": "mlb_20251211_CLE_TB",
+      "date": "2025-12-11",
+      "away_team": "CLE",
+      "home_team": "TB",
+      "away_score": 5,
+      "home_score": 6,
+      "winner": "home",
+      "total_runs": 11,
+      "away_starter": {
+        "name": "Pitcher CLE",
+        "team": "CLE",
+        "era": 5.12,
+        "fip": 5.25,
+        "xfip": 5.37,
+        "xera": 5.07,
+        "whip": 1.44,
+        "k9": 8.4,
+        "bb9": 3.4,
+        "last5_era": 5.7,
+        "gb_pct": 0.437
+      },
+      "home_starter": {
+        "name": "Pitcher TB",
+        "team": "TB",
+        "era": 4.31,
+        "fip": 4.02,
+        "xfip": 4.44,
+        "xera": 3.96,
+        "whip": 1.32,
+        "k9": 8.9,
+        "bb9": 2.9,
+        "last5_era": 4.92,
+        "gb_pct": 0.436
+      },
+      "away_batting": {
+        "team": "CLE",
+        "team_ops": 0.77,
+        "avg": 0.381,
+        "obp": 0.53,
+        "slg": 0.24,
+        "wrc_plus": 101,
+        "k_pct": 0.15,
+        "bb_pct": 0.091,
+        "hard_hit_pct": 0.45,
+        "runs_per_game": 3.75,
+        "last10_record": "12-8",
+        "xwoba": 0.339,
+        "xba": 0.295
+      },
+      "home_batting": {
+        "team": "TB",
+        "team_ops": 0.701,
+        "avg": 0.338,
+        "obp": 0.488,
+        "slg": 0.245,
+        "wrc_plus": 91,
+        "k_pct": 0.179,
+        "bb_pct": 0.09,
+        "hard_hit_pct": 0.351,
+        "runs_per_game": 3.32,
+        "last10_record": "16-10",
+        "xwoba": 0.331,
+        "xba": 0.257
+      },
+      "away_bullpen": {
+        "era": 4.1,
+        "whip": 1.15,
+        "k9": 9.8,
+        "blown_saves": 8
+      },
+      "home_bullpen": {
+        "era": 3.99,
+        "whip": 1.14,
+        "k9": 10.4,
+        "blown_saves": 5
+      },
+      "away_injuries": {
+        "missing_war5_plus": 1,
+        "missing_starter": false,
+        "missing_catcher": false,
+        "depth_rating": 9,
+        "injury_trend": -0.02293629570124689
+      },
+      "home_injuries": {
+        "missing_war5_plus": 1,
+        "missing_starter": false,
+        "missing_catcher": false,
+        "depth_rating": 5,
+        "injury_trend": 0.2685688946183884
+      },
+      "away_momentum": {
+        "last10_record": "5-5",
+        "current_streak": -3,
+        "vs_sos_trend": -0.9929086218244354,
+        "hot_players_count": 1
+      },
+      "home_momentum": {
+        "last10_record": "8-2",
+        "current_streak": 1,
+        "vs_sos_trend": -0.6768360474522277,
+        "hot_players_count": 3
+      },
+      "park_factor": 0.98,
+      "home_record": "10-14",
+      "away_record": "8-11"
+    },
+    {
+      "game_id": "mlb_20251212_WSH_PHI",
+      "date": "2025-12-12",
+      "away_team": "WSH",
+      "home_team": "PHI",
+      "away_score": 4,
+      "home_score": 5,
+      "winner": "home",
+      "total_runs": 9,
+      "away_starter": {
+        "name": "Pitcher WSH",
+        "team": "WSH",
+        "era": 3.06,
+        "fip": 2.87,
+        "xfip": 3.46,
+        "xera": 3.15,
+        "whip": 1.13,
+        "k9": 8.8,
+        "bb9": 2.5,
+        "last5_era": 2.9,
+        "gb_pct": 0.437
+      },
+      "home_starter": {
+        "name": "Pitcher PHI",
+        "team": "PHI",
+        "era": 3.39,
+        "fip": 3.58,
+        "xfip": 3.25,
+        "xera": 3.33,
+        "whip": 1.18,
+        "k9": 9.4,
+        "bb9": 3.0,
+        "last5_era": 3.05,
+        "gb_pct": 0.546
+      },
+      "away_batting": {
+        "team": "WSH",
+        "team_ops": 0.716,
+        "avg": 0.382,
+        "obp": 0.482,
+        "slg": 0.211,
+        "wrc_plus": 106,
+        "k_pct": 0.216,
+        "bb_pct": 0.06,
+        "hard_hit_pct": 0.431,
+        "runs_per_game": 3.34,
+        "last10_record": "9-12",
+        "xwoba": 0.36,
+        "xba": 0.282
+      },
+      "home_batting": {
+        "team": "PHI",
+        "team_ops": 0.796,
+        "avg": 0.377,
+        "obp": 0.514,
+        "slg": 0.286,
+        "wrc_plus": 107,
+        "k_pct": 0.182,
+        "bb_pct": 0.091,
+        "hard_hit_pct": 0.383,
+        "runs_per_game": 3.67,
+        "last10_record": "9-10",
+        "xwoba": 0.323,
+        "xba": 0.284
+      },
+      "away_bullpen": {
+        "era": 3.94,
+        "whip": 1.13,
+        "k9": 10.4,
+        "blown_saves": 3
+      },
+      "home_bullpen": {
+        "era": 3.42,
+        "whip": 1.05,
+        "k9": 10.4,
+        "blown_saves": 3
+      },
+      "away_injuries": {
+        "missing_war5_plus": 0,
+        "missing_starter": true,
+        "missing_catcher": false,
+        "depth_rating": 7,
+        "injury_trend": 0.4570901213054086
+      },
+      "home_injuries": {
+        "missing_war5_plus": 0,
+        "missing_starter": false,
+        "missing_catcher": false,
+        "depth_rating": 9,
+        "injury_trend": -0.7687084319413391
+      },
+      "away_momentum": {
+        "last10_record": "7-3",
+        "current_streak": 0,
+        "vs_sos_trend": -0.4905549877228361,
+        "hot_players_count": 3
+      },
+      "home_momentum": {
+        "last10_record": "3-7",
+        "current_streak": 5,
+        "vs_sos_trend": 0.8511503309981654,
+        "hot_players_count": 4
+      },
+      "park_factor": 1.05,
+      "home_record": "14-7",
+      "away_record": "18-11"
+    },
+    {
+      "game_id": "mlb_20251213_CHC_LAA",
+      "date": "2025-12-13",
+      "away_team": "CHC",
+      "home_team": "LAA",
+      "away_score": 4,
+      "home_score": 5,
+      "winner": "home",
+      "total_runs": 9,
+      "away_starter": {
+        "name": "Pitcher CHC",
+        "team": "CHC",
+        "era": 4.06,
+        "fip": 4.3,
+        "xfip": 3.92,
+        "xera": 3.99,
+        "whip": 1.28,
+        "k9": 8.8,
+        "bb9": 2.5,
+        "last5_era": 3.58,
+        "gb_pct": 0.429
+      },
+      "home_starter": {
+        "name": "Pitcher LAA",
+        "team": "LAA",
+        "era": 4.19,
+        "fip": 4.19,
+        "xfip": 4.07,
+        "xera": 4.05,
+        "whip": 1.3,
+        "k9": 8.9,
+        "bb9": 2.8,
+        "last5_era": 3.9,
+        "gb_pct": 0.432
+      },
+      "away_batting": {
+        "team": "CHC",
+        "team_ops": 0.738,
+        "avg": 0.362,
+        "obp": 0.511,
+        "slg": 0.216,
+        "wrc_plus": 93,
+        "k_pct": 0.215,
+        "bb_pct": 0.06,
+        "hard_hit_pct": 0.424,
+        "runs_per_game": 3.33,
+        "last10_record": "18-11",
+        "xwoba": 0.314,
+        "xba": 0.295
+      },
+      "home_batting": {
+        "team": "LAA",
+        "team_ops": 0.786,
+        "avg": 0.413,
+        "obp": 0.528,
+        "slg": 0.247,
+        "wrc_plus": 119,
+        "k_pct": 0.213,
+        "bb_pct": 0.071,
+        "hard_hit_pct": 0.396,
+        "runs_per_game": 3.28,
+        "last10_record": "18-9",
+        "xwoba": 0.332,
+        "xba": 0.254
+      },
+      "away_bullpen": {
+        "era": 3.72,
+        "whip": 1.1,
+        "k9": 10.7,
+        "blown_saves": 6
+      },
+      "home_bullpen": {
+        "era": 4.11,
+        "whip": 1.15,
+        "k9": 11.1,
+        "blown_saves": 1
+      },
+      "away_injuries": {
+        "missing_war5_plus": 1,
+        "missing_starter": false,
+        "missing_catcher": false,
+        "depth_rating": 8,
+        "injury_trend": -0.8995632297187182
+      },
+      "home_injuries": {
+        "missing_war5_plus": 0,
+        "missing_starter": false,
+        "missing_catcher": false,
+        "depth_rating": 8,
+        "injury_trend": -0.7333217888859422
+      },
+      "away_momentum": {
+        "last10_record": "6-4",
+        "current_streak": 5,
+        "vs_sos_trend": 0.975784906132896,
+        "hot_players_count": 4
+      },
+      "home_momentum": {
+        "last10_record": "5-5",
+        "current_streak": 4,
+        "vs_sos_trend": 0.2253046455235257,
+        "hot_players_count": 4
+      },
+      "park_factor": 1.03,
+      "home_record": "15-13",
+      "away_record": "12-9"
+    },
+    {
+      "game_id": "mlb_20251214_LAD_CIN",
+      "date": "2025-12-14",
+      "away_team": "LAD",
+      "home_team": "CIN",
+      "away_score": 4,
+      "home_score": 5,
+      "winner": "home",
+      "total_runs": 9,
+      "away_starter": {
+        "name": "Pitcher LAD",
+        "team": "LAD",
+        "era": 3.39,
+        "fip": 3.21,
+        "xfip": 3.4,
+        "xera": 3.17,
+        "whip": 1.18,
+        "k9": 9.8,
+        "bb9": 2.5,
+        "last5_era": 3.75,
+        "gb_pct": 0.534
+      },
+      "home_starter": {
+        "name": "Pitcher CIN",
+        "team": "CIN",
+        "era": 2.58,
+        "fip": 2.47,
+        "xfip": 2.66,
+        "xera": 2.61,
+        "whip": 1.06,
+        "k9": 10.5,
+        "bb9": 2.1,
+        "last5_era": 2.97,
+        "gb_pct": 0.409
+      },
+      "away_batting": {
+        "team": "LAD",
+        "team_ops": 0.702,
+        "avg": 0.355,
+        "obp": 0.42,
+        "slg": 0.323,
+        "wrc_plus": 95,
+        "k_pct": 0.185,
+        "bb_pct": 0.07,
+        "hard_hit_pct": 0.444,
+        "runs_per_game": 3.27,
+        "last10_record": "14-14",
+        "xwoba": 0.342,
+        "xba": 0.26
+      },
+      "home_batting": {
+        "team": "CIN",
+        "team_ops": 0.727,
+        "avg": 0.345,
+        "obp": 0.489,
+        "slg": 0.259,
+        "wrc_plus": 101,
+        "k_pct": 0.206,
+        "bb_pct": 0.073,
+        "hard_hit_pct": 0.367,
+        "runs_per_game": 3.16,
+        "last10_record": "15-8",
+        "xwoba": 0.351,
+        "xba": 0.26
+      },
+      "away_bullpen": {
+        "era": 4.13,
+        "whip": 1.16,
+        "k9": 9.0,
+        "blown_saves": 2
+      },
+      "home_bullpen": {
+        "era": 3.47,
+        "whip": 1.06,
+        "k9": 8.6,
+        "blown_saves": 6
+      },
+      "away_injuries": {
+        "missing_war5_plus": 1,
+        "missing_starter": false,
+        "missing_catcher": false,
+        "depth_rating": 7,
+        "injury_trend": 0.5224594157880542
+      },
+      "home_injuries": {
+        "missing_war5_plus": 1,
+        "missing_starter": false,
+        "missing_catcher": false,
+        "depth_rating": 8,
+        "injury_trend": -0.4954569364352388
+      },
+      "away_momentum": {
+        "last10_record": "3-7",
+        "current_streak": 4,
+        "vs_sos_trend": -0.9612334258999786,
+        "hot_players_count": 4
+      },
+      "home_momentum": {
+        "last10_record": "3-7",
+        "current_streak": 2,
+        "vs_sos_trend": -0.5515556685605036,
+        "hot_players_count": 0
+      },
+      "park_factor": 1.04,
+      "home_record": "11-6",
+      "away_record": "17-8"
+    },
+    {
+      "game_id": "mlb_20251215_KC_TOR",
+      "date": "2025-12-15",
+      "away_team": "KC",
+      "home_team": "TOR",
+      "away_score": 7,
+      "home_score": 8,
+      "winner": "home",
+      "total_runs": 15,
+      "away_starter": {
+        "name": "Pitcher KC",
+        "team": "KC",
+        "era": 3.56,
+        "fip": 3.82,
+        "xfip": 3.49,
+        "xera": 3.55,
+        "whip": 1.21,
+        "k9": 9.9,
+        "bb9": 1.9,
+        "last5_era": 2.92,
+        "gb_pct": 0.508
+      },
+      "home_starter": {
+        "name": "Pitcher TOR",
+        "team": "TOR",
+        "era": 4.08,
+        "fip": 3.96,
+        "xfip": 4.32,
+        "xera": 4.26,
+        "whip": 1.29,
+        "k9": 8.9,
+        "bb9": 2.9,
+        "last5_era": 3.87,
+        "gb_pct": 0.541
+      },
+      "away_batting": {
+        "team": "KC",
+        "team_ops": 0.792,
+        "avg": 0.401,
+        "obp": 0.515,
+        "slg": 0.271,
+        "wrc_plus": 102,
+        "k_pct": 0.181,
+        "bb_pct": 0.068,
+        "hard_hit_pct": 0.43,
+        "runs_per_game": 3.55,
+        "last10_record": "16-12",
+        "xwoba": 0.334,
+        "xba": 0.266
+      },
+      "home_batting": {
+        "team": "TOR",
+        "team_ops": 0.72,
+        "avg": 0.355,
+        "obp": 0.46,
+        "slg": 0.271,
+        "wrc_plus": 92,
+        "k_pct": 0.211,
+        "bb_pct": 0.086,
+        "hard_hit_pct": 0.365,
+        "runs_per_game": 3.2,
+        "last10_record": "10-14",
+        "xwoba": 0.341,
+        "xba": 0.259
+      },
+      "away_bullpen": {
+        "era": 4.05,
+        "whip": 1.15,
+        "k9": 9.1,
+        "blown_saves": 3
+      },
+      "home_bullpen": {
+        "era": 3.75,
+        "whip": 1.1,
+        "k9": 9.9,
+        "blown_saves": 2
+      },
+      "away_injuries": {
+        "missing_war5_plus": 1,
+        "missing_starter": false,
+        "missing_catcher": false,
+        "depth_rating": 6,
+        "injury_trend": 0.5009525636540124
+      },
+      "home_injuries": {
+        "missing_war5_plus": 0,
+        "missing_starter": false,
+        "missing_catcher": false,
+        "depth_rating": 7,
+        "injury_trend": -0.9426000044598208
+      },
+      "away_momentum": {
+        "last10_record": "5-5",
+        "current_streak": -1,
+        "vs_sos_trend": -0.02490013521731127,
+        "hot_players_count": 2
+      },
+      "home_momentum": {
+        "last10_record": "5-5",
+        "current_streak": 2,
+        "vs_sos_trend": -0.44068302392482805,
+        "hot_players_count": 4
+      },
+      "park_factor": 1.02,
+      "home_record": "9-9",
+      "away_record": "14-13"
+    },
+    {
+      "game_id": "mlb_20251216_PHI_COL",
+      "date": "2025-12-16",
+      "away_team": "PHI",
+      "home_team": "COL",
+      "away_score": 3,
+      "home_score": 4,
+      "winner": "home",
+      "total_runs": 7,
+      "away_starter": {
+        "name": "Pitcher PHI",
+        "team": "PHI",
+        "era": 3.24,
+        "fip": 3.18,
+        "xfip": 3.03,
+        "xera": 3.36,
+        "whip": 1.16,
+        "k9": 9.7,
+        "bb9": 2.2,
+        "last5_era": 3.41,
+        "gb_pct": 0.5
+      },
+      "home_starter": {
+        "name": "Pitcher COL",
+        "team": "COL",
+        "era": 3.78,
+        "fip": 3.31,
+        "xfip": 4.34,
+        "xera": 3.65,
+        "whip": 1.24,
+        "k9": 9.2,
+        "bb9": 2.3,
+        "last5_era": 3.88,
+        "gb_pct": 0.435
+      },
+      "away_batting": {
+        "team": "PHI",
+        "team_ops": 0.729,
+        "avg": 0.363,
+        "obp": 0.437,
+        "slg": 0.287,
+        "wrc_plus": 94,
+        "k_pct": 0.201,
+        "bb_pct": 0.07,
+        "hard_hit_pct": 0.409,
+        "runs_per_game": 3.46,
+        "last10_record": "9-9",
+        "xwoba": 0.3,
+        "xba": 0.259
+      },
+      "home_batting": {
+        "team": "COL",
+        "team_ops": 0.771,
+        "avg": 0.399,
+        "obp": 0.518,
+        "slg": 0.257,
+        "wrc_plus": 107,
+        "k_pct": 0.203,
+        "bb_pct": 0.095,
+        "hard_hit_pct": 0.425,
+        "runs_per_game": 3.42,
+        "last10_record": "9-6",
+        "xwoba": 0.313,
+        "xba": 0.26
+      },
+      "away_bullpen": {
+        "era": 3.75,
+        "whip": 1.1,
+        "k9": 10.1,
+        "blown_saves": 5
+      },
+      "home_bullpen": {
+        "era": 4.15,
+        "whip": 1.16,
+        "k9": 8.5,
+        "blown_saves": 5
+      },
+      "away_injuries": {
+        "missing_war5_plus": 0,
+        "missing_starter": false,
+        "missing_catcher": false,
+        "depth_rating": 6,
+        "injury_trend": 0.6222841525500951
+      },
+      "home_injuries": {
+        "missing_war5_plus": 1,
+        "missing_starter": false,
+        "missing_catcher": false,
+        "depth_rating": 6,
+        "injury_trend": -0.7630968755770768
+      },
+      "away_momentum": {
+        "last10_record": "6-4",
+        "current_streak": 0,
+        "vs_sos_trend": 0.5513870793964346,
+        "hot_players_count": 3
+      },
+      "home_momentum": {
+        "last10_record": "6-4",
+        "current_streak": 4,
+        "vs_sos_trend": -0.40529373496522525,
+        "hot_players_count": 4
+      },
+      "park_factor": 1.25,
+      "home_record": "9-9",
+      "away_record": "18-9"
+    },
+    {
+      "game_id": "mlb_20251217_MIN_PIT",
+      "date": "2025-12-17",
+      "away_team": "MIN",
+      "home_team": "PIT",
+      "away_score": 4,
+      "home_score": 5,
+      "winner": "home",
+      "total_runs": 9,
+      "away_starter": {
+        "name": "Pitcher MIN",
+        "team": "MIN",
+        "era": 2.62,
+        "fip": 2.48,
+        "xfip": 2.58,
+        "xera": 2.43,
+        "whip": 1.07,
+        "k9": 10.4,
+        "bb9": 2.2,
+        "last5_era": 2.64,
+        "gb_pct": 0.443
+      },
+      "home_starter": {
+        "name": "Pitcher PIT",
+        "team": "PIT",
+        "era": 3.43,
+        "fip": 3.59,
+        "xfip": 3.49,
+        "xera": 3.41,
+        "whip": 1.19,
+        "k9": 10.4,
+        "bb9": 2.0,
+        "last5_era": 3.04,
+        "gb_pct": 0.43
+      },
+      "away_batting": {
+        "team": "MIN",
+        "team_ops": 0.784,
+        "avg": 0.399,
+        "obp": 0.535,
+        "slg": 0.253,
+        "wrc_plus": 106,
+        "k_pct": 0.204,
+        "bb_pct": 0.07,
+        "hard_hit_pct": 0.432,
+        "runs_per_game": 3.89,
+        "last10_record": "15-10",
+        "xwoba": 0.325,
+        "xba": 0.257
+      },
+      "home_batting": {
+        "team": "PIT",
+        "team_ops": 0.765,
+        "avg": 0.348,
+        "obp": 0.515,
+        "slg": 0.253,
+        "wrc_plus": 98,
+        "k_pct": 0.206,
+        "bb_pct": 0.081,
+        "hard_hit_pct": 0.446,
+        "runs_per_game": 3.68,
+        "last10_record": "17-6",
+        "xwoba": 0.362,
+        "xba": 0.266
+      },
+      "away_bullpen": {
+        "era": 3.62,
+        "whip": 1.08,
+        "k9": 11.3,
+        "blown_saves": 5
+      },
+      "home_bullpen": {
+        "era": 3.78,
+        "whip": 1.1,
+        "k9": 9.0,
+        "blown_saves": 0
+      },
+      "away_injuries": {
+        "missing_war5_plus": 1,
+        "missing_starter": false,
+        "missing_catcher": false,
+        "depth_rating": 5,
+        "injury_trend": -0.05997921007929663
+      },
+      "home_injuries": {
+        "missing_war5_plus": 1,
+        "missing_starter": false,
+        "missing_catcher": false,
+        "depth_rating": 5,
+        "injury_trend": 0.7154661888007052
+      },
+      "away_momentum": {
+        "last10_record": "5-5",
+        "current_streak": 3,
+        "vs_sos_trend": 0.387347347966865,
+        "hot_players_count": 2
+      },
+      "home_momentum": {
+        "last10_record": "8-2",
+        "current_streak": 3,
+        "vs_sos_trend": 0.6271320694759452,
+        "hot_players_count": 4
+      },
+      "park_factor": 0.99,
+      "home_record": "14-14",
+      "away_record": "8-14"
+    }
+  ],
+  "count": 10
+}

@@ -1,0 +1,8 @@
+{
+  "game_state": 0.15,
+  "pitching": 0.25,
+  "batting": 0.25,
+  "bullpen": 0.12,
+  "matchups": 0.1,
+  "sabermetrics": 0.13
+}

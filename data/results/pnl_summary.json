@@ -1,0 +1,524 @@
+{
+  "summary": {
+    "total_picks": 50,
+    "winning_picks": 27,
+    "losing_picks": 23,
+    "win_rate": 0.54,
+    "total_wagered": 5000,
+    "total_profit_loss": 154.5454545454543,
+    "roi_percent": 3.0909090909090864
+  },
+  "high_confidence": {
+    "count": 0,
+    "wins": 0,
+    "roi_percent": 0
+  },
+  "risk_metrics": {
+    "max_losing_streak": 4,
+    "sharpe_ratio": 0.032158580050886044,
+    "kelly_criterion_fraction": 0.08800880088008808,
+    "recommended_bet_size": 8.800880088008808
+  },
+  "daily_pnl": [
+    {
+      "date": "2025-12-08",
+      "away_team": "CIN",
+      "home_team": "BOS",
+      "pick": "BOS",
+      "confidence": 0.5433422580645161,
+      "correct": true,
+      "profit_loss": 90.9090909090909,
+      "running_total": 90.9090909090909
+    },
+    {
+      "date": "2025-12-09",
+      "away_team": "SEA",
+      "home_team": "MIL",
+      "pick": "MIL",
+      "confidence": 0.5117200000000001,
+      "correct": true,
+      "profit_loss": 90.9090909090909,
+      "running_total": 181.8181818181818
+    },
+    {
+      "date": "2025-12-10",
+      "away_team": "MIL",
+      "home_team": "CIN",
+      "pick": "CIN",
+      "confidence": 0.5204000000000001,
+      "correct": true,
+      "profit_loss": 90.9090909090909,
+      "running_total": 272.72727272727275
+    },
+    {
+      "date": "2025-12-11",
+      "away_team": "CLE",
+      "home_team": "TB",
+      "pick": "TB",
+      "confidence": 0.5070597368421053,
+      "correct": true,
+      "profit_loss": 90.9090909090909,
+      "running_total": 363.6363636363636
+    },
+    {
+      "date": "2025-12-12",
+      "away_team": "WSH",
+      "home_team": "PHI",
+      "pick": "WSH",
+      "confidence": 0.51461,
+      "correct": false,
+      "profit_loss": -100,
+      "running_total": 263.6363636363636
+    },
+    {
+      "date": "2025-12-13",
+      "away_team": "CHC",
+      "home_team": "LAA",
+      "pick": "CHC",
+      "confidence": 0.5247735714285714,
+      "correct": false,
+      "profit_loss": -100,
+      "running_total": 163.63636363636363
+    },
+    {
+      "date": "2025-12-14",
+      "away_team": "LAD",
+      "home_team": "CIN",
+      "pick": "CIN",
+      "confidence": 0.5366,
+      "correct": true,
+      "profit_loss": 90.9090909090909,
+      "running_total": 254.54545454545453
+    },
+    {
+      "date": "2025-12-15",
+      "away_team": "KC",
+      "home_team": "TOR",
+      "pick": "TOR",
+      "confidence": 0.51451,
+      "correct": true,
+      "profit_loss": 90.9090909090909,
+      "running_total": 345.45454545454544
+    },
+    {
+      "date": "2025-12-16",
+      "away_team": "PHI",
+      "home_team": "COL",
+      "pick": "PHI",
+      "confidence": 0.5405800000000001,
+      "correct": false,
+      "profit_loss": -100,
+      "running_total": 245.45454545454544
+    },
+    {
+      "date": "2025-12-17",
+      "away_team": "MIN",
+      "home_team": "PIT",
+      "pick": "PIT",
+      "confidence": 0.57773,
+      "correct": true,
+      "profit_loss": 90.9090909090909,
+      "running_total": 336.3636363636364
+    },
+    {
+      "date": "2025-12-18",
+      "away_team": "ATL",
+      "home_team": "TEX",
+      "pick": "ATL",
+      "confidence": 0.5214568965517242,
+      "correct": false,
+      "profit_loss": -100,
+      "running_total": 236.36363636363637
+    },
+    {
+      "date": "2025-12-19",
+      "away_team": "BAL",
+      "home_team": "ARI",
+      "pick": "BAL",
+      "confidence": 0.5495071428571429,
+      "correct": false,
+      "profit_loss": -100,
+      "running_total": 136.36363636363637
+    },
+    {
+      "date": "2025-12-20",
+      "away_team": "CHC",
+      "home_team": "ARI",
+      "pick": "ARI",
+      "confidence": 0.5456799999999999,
+      "correct": true,
+      "profit_loss": 90.9090909090909,
+      "running_total": 227.27272727272728
+    },
+    {
+      "date": "2025-12-21",
+      "away_team": "OAK",
+      "home_team": "PIT",
+      "pick": "PIT",
+      "confidence": 0.5936,
+      "correct": true,
+      "profit_loss": 90.9090909090909,
+      "running_total": 318.1818181818182
+    },
+    {
+      "date": "2025-12-22",
+      "away_team": "SD",
+      "home_team": "SEA",
+      "pick": "SEA",
+      "confidence": 0.51464,
+      "correct": true,
+      "profit_loss": 90.9090909090909,
+      "running_total": 409.0909090909091
+    },
+    {
+      "date": "2025-12-23",
+      "away_team": "WSH",
+      "home_team": "PIT",
+      "pick": "PIT",
+      "confidence": 0.51071,
+      "correct": true,
+      "profit_loss": 90.9090909090909,
+      "running_total": 500.0
+    },
+    {
+      "date": "2025-12-24",
+      "away_team": "NYY",
+      "home_team": "PHI",
+      "pick": "PHI",
+      "confidence": 0.589835,
+      "correct": true,
+      "profit_loss": 90.9090909090909,
+      "running_total": 590.9090909090909
+    },
+    {
+      "date": "2025-12-25",
+      "away_team": "BOS",
+      "home_team": "WSH",
+      "pick": "BOS",
+      "confidence": 0.52718,
+      "correct": false,
+      "profit_loss": -100,
+      "running_total": 490.9090909090909
+    },
+    {
+      "date": "2025-12-26",
+      "away_team": "CIN",
+      "home_team": "MIA",
+      "pick": "MIA",
+      "confidence": 0.5093181818181818,
+      "correct": true,
+      "profit_loss": 90.9090909090909,
+      "running_total": 581.8181818181818
+    },
+    {
+      "date": "2025-12-27",
+      "away_team": "STL",
+      "home_team": "MIL",
+      "pick": "STL",
+      "confidence": 0.52073,
+      "correct": false,
+      "profit_loss": -100,
+      "running_total": 481.81818181818176
+    },
+    {
+      "date": "2025-12-28",
+      "away_team": "ARI",
+      "home_team": "CIN",
+      "pick": "ARI",
+      "confidence": 0.5118199999999999,
+      "correct": false,
+      "profit_loss": -100,
+      "running_total": 381.81818181818176
+    },
+    {
+      "date": "2025-12-29",
+      "away_team": "SD",
+      "home_team": "TB",
+      "pick": "TB",
+      "confidence": 0.5284922338830585,
+      "correct": true,
+      "profit_loss": 90.9090909090909,
+      "running_total": 472.72727272727263
+    },
+    {
+      "date": "2025-12-30",
+      "away_team": "MIA",
+      "home_team": "CWS",
+      "pick": "CWS",
+      "confidence": 0.5144984210526315,
+      "correct": true,
+      "profit_loss": 90.9090909090909,
+      "running_total": 563.6363636363635
+    },
+    {
+      "date": "2025-12-31",
+      "away_team": "TB",
+      "home_team": "CHC",
+      "pick": "CHC",
+      "confidence": 0.50518,
+      "correct": true,
+      "profit_loss": 90.9090909090909,
+      "running_total": 654.5454545454544
+    },
+    {
+      "date": "2026-01-01",
+      "away_team": "MIA",
+      "home_team": "MIL",
+      "pick": "MIA",
+      "confidence": 0.56061,
+      "correct": false,
+      "profit_loss": -100,
+      "running_total": 554.5454545454544
+    },
+    {
+      "date": "2026-01-02",
+      "away_team": "OAK",
+      "home_team": "CIN",
+      "pick": "OAK",
+      "confidence": 0.5400289655172413,
+      "correct": false,
+      "profit_loss": -100,
+      "running_total": 454.5454545454544
+    },
+    {
+      "date": "2026-01-03",
+      "away_team": "TEX",
+      "home_team": "WSH",
+      "pick": "WSH",
+      "confidence": 0.5414,
+      "correct": true,
+      "profit_loss": 90.9090909090909,
+      "running_total": 545.4545454545453
+    },
+    {
+      "date": "2026-01-04",
+      "away_team": "MIL",
+      "home_team": "CHC",
+      "pick": "MIL",
+      "confidence": 0.5738815384615384,
+      "correct": false,
+      "profit_loss": -100,
+      "running_total": 445.45454545454527
+    },
+    {
+      "date": "2026-01-05",
+      "away_team": "TB",
+      "home_team": "CIN",
+      "pick": "TB",
+      "confidence": 0.54908,
+      "correct": false,
+      "profit_loss": -100,
+      "running_total": 345.45454545454527
+    },
+    {
+      "date": "2026-01-06",
+      "away_team": "BOS",
+      "home_team": "ATL",
+      "pick": "BOS",
+      "confidence": 0.51103,
+      "correct": false,
+      "profit_loss": -100,
+      "running_total": 245.45454545454527
+    },
+    {
+      "date": "2026-01-07",
+      "away_team": "LAD",
+      "home_team": "SD",
+      "pick": "SD",
+      "confidence": 0.5175315789473685,
+      "correct": true,
+      "profit_loss": 90.9090909090909,
+      "running_total": 336.36363636363615
+    },
+    {
+      "date": "2026-01-08",
+      "away_team": "TEX",
+      "home_team": "NYY",
+      "pick": "NYY",
+      "confidence": 0.56865,
+      "correct": true,
+      "profit_loss": 90.9090909090909,
+      "running_total": 427.272727272727
+    },
+    {
+      "date": "2026-01-09",
+      "away_team": "MIA",
+      "home_team": "CWS",
+      "pick": "MIA",
+      "confidence": 0.5271427067669173,
+      "correct": false,
+      "profit_loss": -100,
+      "running_total": 327.272727272727
+    },
+    {
+      "date": "2026-01-10",
+      "away_team": "LAD",
+      "home_team": "KC",
+      "pick": "LAD",
+      "confidence": 0.5163599999999999,
+      "correct": false,
+      "profit_loss": -100,
+      "running_total": 227.27272727272702
+    },
+    {
+      "date": "2026-01-11",
+      "away_team": "MIA",
+      "home_team": "NYY",
+      "pick": "MIA",
+      "confidence": 0.5025192307692308,
+      "correct": false,
+      "profit_loss": -100,
+      "running_total": 127.27272727272702
+    },
+    {
+      "date": "2026-01-12",
+      "away_team": "CIN",
+      "home_team": "PHI",
+      "pick": "CIN",
+      "confidence": 0.5343,
+      "correct": false,
+      "profit_loss": -100,
+      "running_total": 27.272727272727025
+    },
+    {
+      "date": "2026-01-13",
+      "away_team": "TB",
+      "home_team": "TEX",
+      "pick": "TEX",
+      "confidence": 0.5084775,
+      "correct": true,
+      "profit_loss": 90.9090909090909,
+      "running_total": 118.18181818181793
+    },
+    {
+      "date": "2026-01-14",
+      "away_team": "MIN",
+      "home_team": "SF",
+      "pick": "SF",
+      "confidence": 0.5808210344827587,
+      "correct": true,
+      "profit_loss": 90.9090909090909,
+      "running_total": 209.09090909090884
+    },
+    {
+      "date": "2026-01-15",
+      "away_team": "COL",
+      "home_team": "MIA",
+      "pick": "MIA",
+      "confidence": 0.5339665384615384,
+      "correct": true,
+      "profit_loss": 90.9090909090909,
+      "running_total": 299.9999999999998
+    },
+    {
+      "date": "2026-01-16",
+      "away_team": "PIT",
+      "home_team": "CHC",
+      "pick": "PIT",
+      "confidence": 0.5260169565217392,
+      "correct": false,
+      "profit_loss": -100,
+      "running_total": 199.99999999999977
+    },
+    {
+      "date": "2026-01-17",
+      "away_team": "MIN",
+      "home_team": "PIT",
+      "pick": "PIT",
+      "confidence": 0.52005375,
+      "correct": false,
+      "profit_loss": -100,
+      "running_total": 99.99999999999977
+    },
+    {
+      "date": "2026-01-18",
+      "away_team": "SEA",
+      "home_team": "WSH",
+      "pick": "WSH",
+      "confidence": 0.5514957142857143,
+      "correct": true,
+      "profit_loss": 90.9090909090909,
+      "running_total": 190.90909090909068
+    },
+    {
+      "date": "2026-01-19",
+      "away_team": "NYM",
+      "home_team": "SEA",
+      "pick": "SEA",
+      "confidence": 0.5275507692307693,
+      "correct": true,
+      "profit_loss": 90.9090909090909,
+      "running_total": 281.8181818181816
+    },
+    {
+      "date": "2026-01-20",
+      "away_team": "WSH",
+      "home_team": "STL",
+      "pick": "STL",
+      "confidence": 0.61438,
+      "correct": true,
+      "profit_loss": 90.9090909090909,
+      "running_total": 372.7272727272725
+    },
+    {
+      "date": "2026-01-21",
+      "away_team": "DET",
+      "home_team": "BAL",
+      "pick": "DET",
+      "confidence": 0.5035743181818182,
+      "correct": false,
+      "profit_loss": -100,
+      "running_total": 272.7272727272725
+    },
+    {
+      "date": "2026-01-22",
+      "away_team": "BAL",
+      "home_team": "TB",
+      "pick": "TB",
+      "confidence": 0.55699,
+      "correct": true,
+      "profit_loss": 90.9090909090909,
+      "running_total": 363.6363636363634
+    },
+    {
+      "date": "2026-01-23",
+      "away_team": "PIT",
+      "home_team": "STL",
+      "pick": "PIT",
+      "confidence": 0.54644,
+      "correct": false,
+      "profit_loss": -100,
+      "running_total": 263.6363636363634
+    },
+    {
+      "date": "2026-01-24",
+      "away_team": "PIT",
+      "home_team": "LAA",
+      "pick": "PIT",
+      "confidence": 0.50111,
+      "correct": false,
+      "profit_loss": -100,
+      "running_total": 163.6363636363634
+    },
+    {
+      "date": "2026-01-25",
+      "away_team": "TOR",
+      "home_team": "SD",
+      "pick": "TOR",
+      "confidence": 0.5319125,
+      "correct": false,
+      "profit_loss": -100,
+      "running_total": 63.6363636363634
+    },
+    {
+      "date": "2026-01-26",
+      "away_team": "CWS",
+      "home_team": "DET",
+      "pick": "DET",
+      "confidence": 0.52665,
+      "correct": true,
+      "profit_loss": 90.9090909090909,
+      "running_total": 154.5454545454543
+    }
+  ]
+}

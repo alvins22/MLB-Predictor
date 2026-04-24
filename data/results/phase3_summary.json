@@ -1,0 +1,46 @@
+{
+  "phase": "Phase 3: Expanded Backtest",
+  "dataset_size": {
+    "total": 200,
+    "train": 150,
+    "test": 50
+  },
+  "train_metrics": {
+    "total_games": 150,
+    "correct_picks": 84,
+    "overall_accuracy": 0.56,
+    "accuracy_by_confidence": {
+      "50-60%": 0.5608108108108109,
+      "60-70%": 0.5
+    },
+    "calibration_error": 0.49711342415396464,
+    "brier_score": 0.24867456381619682,
+    "ou_accuracy": 0.5066666666666667,
+    "ou_mae": 1.8733333333333333
+  },
+  "test_metrics": {
+    "total_games": 50,
+    "correct_picks": 32,
+    "overall_accuracy": 0.64,
+    "accuracy_by_confidence": {
+      "50-60%": 0.6739130434782609,
+      "60-70%": 0.25
+    },
+    "calibration_error": 0.48956702029000454,
+    "brier_score": 0.24233468830844998,
+    "ou_accuracy": 0.42,
+    "ou_mae": 1.86
+  },
+  "baseline_accuracy": 0.54,
+  "ml_accuracy": 0.64,
+  "improvement": 9.999999999999998,
+  "pnl": {
+    "total_picks": 50,
+    "winning_picks": 32,
+    "losing_picks": 18,
+    "win_rate": 0.64,
+    "total_wagered": 5000,
+    "total_profit_loss": 1109.0909090909086,
+    "roi_percent": 22.181818181818173
+  }
+}

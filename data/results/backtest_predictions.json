@@ -1,0 +1,2365 @@
+{
+  "predictions": [
+    {
+      "game_id": "mlb_20251208_CIN_BOS",
+      "date": "2025-12-08",
+      "away_team": "CIN",
+      "home_team": "BOS",
+      "predicted_winner": "home",
+      "predicted_team": "BOS",
+      "win_probability_away": 0.4566577419354839,
+      "win_probability_home": 0.5433422580645161,
+      "confidence": 0.5433422580645161,
+      "predicted_final_score": {
+        "away": 5,
+        "home": 5,
+        "total": 10
+      },
+      "key_swing_factor": "situational",
+      "upset_risk": "HIGH",
+      "composite_scores": {
+        "away": 6.127354838709679,
+        "home": 6.994200000000001
+      },
+      "factor_scores": {
+        "away": {
+          "pitching": 7.0,
+          "batting": 5.0,
+          "bullpen": 5.5,
+          "situational": 8.829032258064519,
+          "advanced": 2.8900000000000015
+        },
+        "home": {
+          "pitching": 7.0,
+          "batting": 5.0,
+          "bullpen": 5.5,
+          "situational": 10.0,
+          "advanced": 6.346
+        }
+      },
+      "agent_results": {
+        "GameStateMonitor": {
+          "name": "GameStateMonitor",
+          "away_score": 5.0,
+          "home_score": 5.0,
+          "details": {
+            "current_away_runs": 0,
+            "current_home_runs": 0,
+            "inning": 1,
+            "outs": 0,
+            "runners": [],
+            "leverage_index": 1.0,
+            "live_win_prob_away": 0.5,
+            "live_win_prob_home": 0.5,
+            "bullpen_warming": {}
+          }
+        },
+        "PitcherAnalyzer": {
+          "name": "PitcherAnalyzer",
+          "away_score": 7.0,
+          "home_score": 7.0,
+          "details": {
+            "away_pitcher": {
+              "name": "Pitcher CIN",
+              "2026_era": 2.64,
+              "fip": 2.71,
+              "xfip": 2.96,
+              "whip": 1.07,
+              "k9": 9.0,
+              "last5_era": 2.86
+            },
+            "home_pitcher": {
+              "name": "Pitcher BOS",
+              "2026_era": 3.25,
+              "fip": 3.41,
+              "xfip": 3.27,
+              "whip": 1.16,
+              "k9": 9.1,
+              "last5_era": 3.77
+            }
+          }
+        },
+        "LineupAnalyzer": {
+          "name": "LineupAnalyzer",
+          "away_score": 5.0,
+          "home_score": 5.0,
+          "details": {
+            "away_lineup_count": 0,
+            "home_lineup_count": 0,
+            "away_flags": {
+              "on_fire": [],
+              "ice_cold": [],
+              "owns_pitcher": [],
+              "dominated": []
+            },
+            "home_flags": {
+              "on_fire": [],
+              "ice_cold": [],
+              "owns_pitcher": [],
+              "dominated": []
+            },
+            "away_avg_wrc_plus": 100,
+            "home_avg_wrc_plus": 100,
+            "away_team_ops": 0.75,
+            "home_team_ops": 0.75
+          }
+        },
+        "BullpenAnalyzer": {
+          "name": "BullpenAnalyzer",
+          "away_score": 5.5,
+          "home_score": 5.5,
+          "details": {
+            "away_bullpen": {
+              "era": 3.7,
+              "whip": 1.09,
+              "k9": 8.5,
+              "blown_saves": 5,
+              "availability": "AVAILABLE"
+            },
+            "home_bullpen": {
+              "era": 3.53,
+              "whip": 1.07,
+              "k9": 9.3,
+              "blown_saves": 6,
+              "availability": "AVAILABLE"
+            }
+          }
+        },
+        "SituationalContext": {
+          "name": "SituationalContext",
+          "away_score": 8.829032258064519,
+          "home_score": 10.0,
+          "details": {
+            "away_record": "18-13",
+            "home_record": "13-9",
+            "park_factor": 1.07,
+            "h2h_series": "0-0",
+            "weather": {},
+            "umpire": "TBA",
+            "away_1run_record": "0-0",
+            "home_1run_record": "0-0",
+            "away_trailing_after_6": "0-0",
+            "home_trailing_after_6": "0-0"
+          }
+        },
+        "SabermetricsAnalyzer": {
+          "name": "SabermetricsAnalyzer",
+          "away_score": 2.8900000000000015,
+          "home_score": 6.346,
+          "details": {
+            "away_xwoba": 0.321,
+            "home_xwoba": 0.357,
+            "away_xba": 0.235,
+            "home_xba": 0.243,
+            "away_pitcher_xera": 2.5,
+            "home_pitcher_xera": 3.14,
+            "away_pitcher_xfip": 2.96,
+            "home_pitcher_xfip": 3.27,
+            "regression_risk": {
+              "away": "NEUTRAL",
+              "home": "NEUTRAL"
+            }
+          }
+        }
+      },
+      "actual_winner": "home",
+      "actual_total": 13,
+      "actual_away_score": 6,
+      "actual_home_score": 7,
+      "away_starter": {
+        "name": "Pitcher CIN",
+        "team": "CIN",
+        "era": 2.64,
+        "fip": 2.71,
+        "xfip": 2.96,
+        "xera": 2.5,
+        "whip": 1.07,
+        "k9": 9.0,
+        "bb9": 2.5,
+        "last5_era": 2.86,
+        "gb_pct": 0.404
+      },
+      "home_starter": {
+        "name": "Pitcher BOS",
+        "team": "BOS",
+        "era": 3.25,
+        "fip": 3.41,
+        "xfip": 3.27,
+        "xera": 3.14,
+        "whip": 1.16,
+        "k9": 9.1,
+        "bb9": 2.5,
+        "last5_era": 3.77,
+        "gb_pct": 0.521
+      },
+      "away_batting": {
+        "team": "CIN",
+        "team_ops": 0.84,
+        "avg": 0.416,
+        "obp": 0.543,
+        "slg": 0.325,
+        "wrc_plus": 122,
+        "k_pct": 0.186,
+        "bb_pct": 0.093,
+        "hard_hit_pct": 0.36,
+        "runs_per_game": 4.0,
+        "last10_record": "8-13",
+        "xwoba": 0.321,
+        "xba": 0.235
+      },
+      "home_batting": {
+        "team": "BOS",
+        "team_ops": 0.767,
+        "avg": 0.374,
+        "obp": 0.525,
+        "slg": 0.218,
+        "wrc_plus": 107,
+        "k_pct": 0.178,
+        "bb_pct": 0.081,
+        "hard_hit_pct": 0.373,
+        "runs_per_game": 3.46,
+        "last10_record": "12-7",
+        "xwoba": 0.357,
+        "xba": 0.243
+      },
+      "away_bullpen": {
+        "era": 3.7,
+        "whip": 1.09,
+        "k9": 8.5,
+        "blown_saves": 5
+      },
+      "home_bullpen": {
+        "era": 3.53,
+        "whip": 1.07,
+        "k9": 9.3,
+        "blown_saves": 6
+      },
+      "correct": true
+    },
+    {
+      "game_id": "mlb_20251209_SEA_MIL",
+      "date": "2025-12-09",
+      "away_team": "SEA",
+      "home_team": "MIL",
+      "predicted_winner": "home",
+      "predicted_team": "MIL",
+      "win_probability_away": 0.48827999999999994,
+      "win_probability_home": 0.5117200000000001,
+      "confidence": 0.5117200000000001,
+      "predicted_final_score": {
+        "away": 5,
+        "home": 5,
+        "total": 10
+      },
+      "key_swing_factor": "advanced",
+      "upset_risk": "HIGH",
+      "composite_scores": {
+        "away": 6.0722000000000005,
+        "home": 6.306600000000001
+      },
+      "factor_scores": {
+        "away": {
+          "pitching": 5.0,
+          "batting": 5.0,
+          "bullpen": 5.5,
+          "situational": 5.2,
+          "advanced": 7.336000000000001
+        },
+        "home": {
+          "pitching": 1.0,
+          "batting": 5.0,
+          "bullpen": 7.5,
+          "situational": 10.0,
+          "advanced": 7.408000000000007
+        }
+      },
+      "agent_results": {
+        "GameStateMonitor": {
+          "name": "GameStateMonitor",
+          "away_score": 5.0,
+          "home_score": 5.0,
+          "details": {
+            "current_away_runs": 0,
+            "current_home_runs": 0,
+            "inning": 1,
+            "outs": 0,
+            "runners": [],
+            "leverage_index": 1.0,
+            "live_win_prob_away": 0.5,
+            "live_win_prob_home": 0.5,
+            "bullpen_warming": {}
+          }
+        },
+        "PitcherAnalyzer": {
+          "name": "PitcherAnalyzer",
+          "away_score": 5.0,
+          "home_score": 1.0,
+          "details": {
+            "away_pitcher": {
+              "name": "Pitcher SEA",
+              "2026_era": 3.63,
+              "fip": 3.64,
+              "xfip": 3.89,
+              "whip": 1.22,
+              "k9": 10.1,
+              "last5_era": 3.39
+            },
+            "home_pitcher": {
+              "name": "Pitcher MIL",
+              "2026_era": 5.76,
+              "fip": 5.83,
+              "xfip": 5.79,
+              "whip": 1.54,
+              "k9": 8.8,
+              "last5_era": 5.36
+            }
+          }
+        },
+        "LineupAnalyzer": {
+          "name": "LineupAnalyzer",
+          "away_score": 5.0,
+          "home_score": 5.0,
+          "details": {
+            "away_lineup_count": 0,
+            "home_lineup_count": 0,
+            "away_flags": {
+              "on_fire": [],
+              "ice_cold": [],
+              "owns_pitcher": [],
+              "dominated": []
+            },
+            "home_flags": {
+              "on_fire": [],
+              "ice_cold": [],
+              "owns_pitcher": [],
+              "dominated": []
+            },
+            "away_avg_wrc_plus": 100,
+            "home_avg_wrc_plus": 100,
+            "away_team_ops": 0.75,
+            "home_team_ops": 0.75
+          }
+        },
+        "BullpenAnalyzer": {
+          "name": "BullpenAnalyzer",
+          "away_score": 5.5,
+          "home_score": 7.5,
+          "details": {
+            "away_bullpen": {
+              "era": 3.83,
+              "whip": 1.11,
+              "k9": 10.2,
+              "blown_saves": 2,
+              "availability": "AVAILABLE"
+            },
+            "home_bullpen": {
+              "era": 3.4,
+              "whip": 1.05,
+              "k9": 9.9,
+              "blown_saves": 4,
+              "availability": "FRESH"
+            }
+          }
+        },
+        "SituationalContext": {
+          "name": "SituationalContext",
+          "away_score": 5.2,
+          "home_score": 10.0,
+          "details": {
+            "away_record": "12-12",
+            "home_record": "16-9",
+            "park_factor": 1.04,
+            "h2h_series": "0-0",
+            "weather": {},
+            "umpire": "TBA",
+            "away_1run_record": "0-0",
+            "home_1run_record": "0-0",
+            "away_trailing_after_6": "0-0",
+            "home_trailing_after_6": "0-0"
+          }
+        },
+        "SabermetricsAnalyzer": {
+          "name": "SabermetricsAnalyzer",
+          "away_score": 7.336000000000001,
+          "home_score": 7.408000000000007,
+          "details": {
+            "away_xwoba": 0.363,
+            "home_xwoba": 0.34,
+            "away_xba": 0.253,
+            "home_xba": 0.279,
+            "away_pitcher_xera": 3.61,
+            "home_pitcher_xera": 5.92,
+            "away_pitcher_xfip": 3.89,
+            "home_pitcher_xfip": 5.79,
+            "regression_risk": {
+              "away": "NEUTRAL",
+              "home": "NEUTRAL"
+            }
+          }
+        }
+      },
+      "actual_winner": "home",
+      "actual_total": 9,
+      "actual_away_score": 4,
+      "actual_home_score": 5,
+      "away_starter": {
+        "name": "Pitcher SEA",
+        "team": "SEA",
+        "era": 3.63,
+        "fip": 3.64,
+        "xfip": 3.89,
+        "xera": 3.61,
+        "whip": 1.22,
+        "k9": 10.1,
+        "bb9": 2.8,
+        "last5_era": 3.39,
+        "gb_pct": 0.433
+      },
+      "home_starter": {
+        "name": "Pitcher MIL",
+        "team": "MIL",
+        "era": 5.76,
+        "fip": 5.83,
+        "xfip": 5.79,
+        "xera": 5.92,
+        "whip": 1.54,
+        "k9": 8.8,
+        "bb9": 3.3,
+        "last5_era": 5.36,
+        "gb_pct": 0.41
+      },
+      "away_batting": {
+        "team": "SEA",
+        "team_ops": 0.78,
+        "avg": 0.351,
+        "obp": 0.51,
+        "slg": 0.272,
+        "wrc_plus": 103,
+        "k_pct": 0.191,
+        "bb_pct": 0.068,
+        "hard_hit_pct": 0.404,
+        "runs_per_game": 3.54,
+        "last10_record": "9-10",
+        "xwoba": 0.363,
+        "xba": 0.253
+      },
+      "home_batting": {
+        "team": "MIL",
+        "team_ops": 0.685,
+        "avg": 0.349,
+        "obp": 0.455,
+        "slg": 0.253,
+        "wrc_plus": 96,
+        "k_pct": 0.246,
+        "bb_pct": 0.079,
+        "hard_hit_pct": 0.414,
+        "runs_per_game": 3.12,
+        "last10_record": "17-9",
+        "xwoba": 0.34,
+        "xba": 0.279
+      },
+      "away_bullpen": {
+        "era": 3.83,
+        "whip": 1.11,
+        "k9": 10.2,
+        "blown_saves": 2
+      },
+      "home_bullpen": {
+        "era": 3.4,
+        "whip": 1.05,
+        "k9": 9.9,
+        "blown_saves": 4
+      },
+      "correct": true
+    },
+    {
+      "game_id": "mlb_20251211_CLE_TB",
+      "date": "2025-12-11",
+      "away_team": "CLE",
+      "home_team": "TB",
+      "predicted_winner": "home",
+      "predicted_team": "TB",
+      "win_probability_away": 0.4929402631578947,
+      "win_probability_home": 0.5070597368421053,
+      "confidence": 0.5070597368421053,
+      "predicted_final_score": {
+        "away": 4,
+        "home": 4,
+        "total": 8
+      },
+      "key_swing_factor": "situational",
+      "upset_risk": "HIGH",
+      "composite_scores": {
+        "away": 5.069105263157896,
+        "home": 5.210300000000002
+      },
+      "factor_scores": {
+        "away": {
+          "pitching": 3.0,
+          "batting": 5.0,
+          "bullpen": 4.0,
+          "situational": 1.6473684210526296,
+          "advanced": 8.110000000000003
+        },
+        "home": {
+          "pitching": 5.0,
+          "batting": 5.0,
+          "bullpen": 5.5,
+          "situational": 2.55,
+          "advanced": 5.014000000000005
+        }
+      },
+      "agent_results": {
+        "GameStateMonitor": {
+          "name": "GameStateMonitor",
+          "away_score": 5.0,
+          "home_score": 5.0,
+          "details": {
+            "current_away_runs": 0,
+            "current_home_runs": 0,
+            "inning": 1,
+            "outs": 0,
+            "runners": [],
+            "leverage_index": 1.0,
+            "live_win_prob_away": 0.5,
+            "live_win_prob_home": 0.5,
+            "bullpen_warming": {}
+          }
+        },
+        "PitcherAnalyzer": {
+          "name": "PitcherAnalyzer",
+          "away_score": 3.0,
+          "home_score": 5.0,
+          "details": {
+            "away_pitcher": {
+              "name": "Pitcher CLE",
+              "2026_era": 5.12,
+              "fip": 5.25,
+              "xfip": 5.37,
+              "whip": 1.44,
+              "k9": 8.4,
+              "last5_era": 5.7
+            },
+            "home_pitcher": {
+              "name": "Pitcher TB",
+              "2026_era": 4.31,
+              "fip": 4.02,
+              "xfip": 4.44,
+              "whip": 1.32,
+              "k9": 8.9,
+              "last5_era": 4.92
+            }
+          }
+        },
+        "LineupAnalyzer": {
+          "name": "LineupAnalyzer",
+          "away_score": 5.0,
+          "home_score": 5.0,
+          "details": {
+            "away_lineup_count": 0,
+            "home_lineup_count": 0,
+            "away_flags": {
+              "on_fire": [],
+              "ice_cold": [],
+              "owns_pitcher": [],
+              "dominated": []
+            },
+            "home_flags": {
+              "on_fire": [],
+              "ice_cold": [],
+              "owns_pitcher": [],
+              "dominated": []
+            },
+            "away_avg_wrc_plus": 100,
+            "home_avg_wrc_plus": 100,
+            "away_team_ops": 0.75,
+            "home_team_ops": 0.75
+          }
+        },
+        "BullpenAnalyzer": {
+          "name": "BullpenAnalyzer",
+          "away_score": 4.0,
+          "home_score": 5.5,
+          "details": {
+            "away_bullpen": {
+              "era": 4.1,
+              "whip": 1.15,
+              "k9": 9.8,
+              "blown_saves": 8,
+              "availability": "PROBABLY_UNAVAILABLE"
+            },
+            "home_bullpen": {
+              "era": 3.99,
+              "whip": 1.14,
+              "k9": 10.4,
+              "blown_saves": 5,
+              "availability": "AVAILABLE"
+            }
+          }
+        },
+        "SituationalContext": {
+          "name": "SituationalContext",
+          "away_score": 1.6473684210526296,
+          "home_score": 2.55,
+          "details": {
+            "away_record": "8-11",
+            "home_record": "10-14",
+            "park_factor": 0.98,
+            "h2h_series": "0-0",
+            "weather": {},
+            "umpire": "TBA",
+            "away_1run_record": "0-0",
+            "home_1run_record": "0-0",
+            "away_trailing_after_6": "0-0",
+            "home_trailing_after_6": "0-0"
+          }
+        },
+        "SabermetricsAnalyzer": {
+          "name": "SabermetricsAnalyzer",
+          "away_score": 8.110000000000003,
+          "home_score": 5.014000000000005,
+          "details": {
+            "away_xwoba": 0.339,
+            "home_xwoba": 0.331,
+            "away_xba": 0.295,
+            "home_xba": 0.257,
+            "away_pitcher_xera": 5.07,
+            "home_pitcher_xera": 3.96,
+            "away_pitcher_xfip": 5.37,
+            "home_pitcher_xfip": 4.44,
+            "regression_risk": {
+              "away": "NEUTRAL",
+              "home": "NEUTRAL"
+            }
+          }
+        }
+      },
+      "actual_winner": "home",
+      "actual_total": 11,
+      "actual_away_score": 5,
+      "actual_home_score": 6,
+      "away_starter": {
+        "name": "Pitcher CLE",
+        "team": "CLE",
+        "era": 5.12,
+        "fip": 5.25,
+        "xfip": 5.37,
+        "xera": 5.07,
+        "whip": 1.44,
+        "k9": 8.4,
+        "bb9": 3.4,
+        "last5_era": 5.7,
+        "gb_pct": 0.437
+      },
+      "home_starter": {
+        "name": "Pitcher TB",
+        "team": "TB",
+        "era": 4.31,
+        "fip": 4.02,
+        "xfip": 4.44,
+        "xera": 3.96,
+        "whip": 1.32,
+        "k9": 8.9,
+        "bb9": 2.9,
+        "last5_era": 4.92,
+        "gb_pct": 0.436
+      },
+      "away_batting": {
+        "team": "CLE",
+        "team_ops": 0.77,
+        "avg": 0.381,
+        "obp": 0.53,
+        "slg": 0.24,
+        "wrc_plus": 101,
+        "k_pct": 0.15,
+        "bb_pct": 0.091,
+        "hard_hit_pct": 0.45,
+        "runs_per_game": 3.75,
+        "last10_record": "12-8",
+        "xwoba": 0.339,
+        "xba": 0.295
+      },
+      "home_batting": {
+        "team": "TB",
+        "team_ops": 0.701,
+        "avg": 0.338,
+        "obp": 0.488,
+        "slg": 0.245,
+        "wrc_plus": 91,
+        "k_pct": 0.179,
+        "bb_pct": 0.09,
+        "hard_hit_pct": 0.351,
+        "runs_per_game": 3.32,
+        "last10_record": "16-10",
+        "xwoba": 0.331,
+        "xba": 0.257
+      },
+      "away_bullpen": {
+        "era": 4.1,
+        "whip": 1.15,
+        "k9": 9.8,
+        "blown_saves": 8
+      },
+      "home_bullpen": {
+        "era": 3.99,
+        "whip": 1.14,
+        "k9": 10.4,
+        "blown_saves": 5
+      },
+      "correct": true
+    },
+    {
+      "game_id": "mlb_20251212_WSH_PHI",
+      "date": "2025-12-12",
+      "away_team": "WSH",
+      "home_team": "PHI",
+      "predicted_winner": "away",
+      "predicted_team": "WSH",
+      "win_probability_away": 0.51461,
+      "win_probability_home": 0.48539,
+      "confidence": 0.51461,
+      "predicted_final_score": {
+        "away": 6,
+        "home": 6,
+        "total": 12
+      },
+      "key_swing_factor": "situational",
+      "upset_risk": "HIGH",
+      "composite_scores": {
+        "away": 7.564800000000001,
+        "home": 7.272600000000001
+      },
+      "factor_scores": {
+        "away": {
+          "pitching": 7.0,
+          "batting": 5.0,
+          "bullpen": 5.5,
+          "situational": 9.7,
+          "advanced": 9.424
+        },
+        "home": {
+          "pitching": 7.0,
+          "batting": 5.0,
+          "bullpen": 7.5,
+          "situational": 10.0,
+          "advanced": 6.238000000000001
+        }
+      },
+      "agent_results": {
+        "GameStateMonitor": {
+          "name": "GameStateMonitor",
+          "away_score": 5.0,
+          "home_score": 5.0,
+          "details": {
+            "current_away_runs": 0,
+            "current_home_runs": 0,
+            "inning": 1,
+            "outs": 0,
+            "runners": [],
+            "leverage_index": 1.0,
+            "live_win_prob_away": 0.5,
+            "live_win_prob_home": 0.5,
+            "bullpen_warming": {}
+          }
+        },
+        "PitcherAnalyzer": {
+          "name": "PitcherAnalyzer",
+          "away_score": 7.0,
+          "home_score": 7.0,
+          "details": {
+            "away_pitcher": {
+              "name": "Pitcher WSH",
+              "2026_era": 3.06,
+              "fip": 2.87,
+              "xfip": 3.46,
+              "whip": 1.13,
+              "k9": 8.8,
+              "last5_era": 2.9
+            },
+            "home_pitcher": {
+              "name": "Pitcher PHI",
+              "2026_era": 3.39,
+              "fip": 3.58,
+              "xfip": 3.25,
+              "whip": 1.18,
+              "k9": 9.4,
+              "last5_era": 3.05
+            }
+          }
+        },
+        "LineupAnalyzer": {
+          "name": "LineupAnalyzer",
+          "away_score": 5.0,
+          "home_score": 5.0,
+          "details": {
+            "away_lineup_count": 0,
+            "home_lineup_count": 0,
+            "away_flags": {
+              "on_fire": [],
+              "ice_cold": [],
+              "owns_pitcher": [],
+              "dominated": []
+            },
+            "home_flags": {
+              "on_fire": [],
+              "ice_cold": [],
+              "owns_pitcher": [],
+              "dominated": []
+            },
+            "away_avg_wrc_plus": 100,
+            "home_avg_wrc_plus": 100,
+            "away_team_ops": 0.75,
+            "home_team_ops": 0.75
+          }
+        },
+        "BullpenAnalyzer": {
+          "name": "BullpenAnalyzer",
+          "away_score": 5.5,
+          "home_score": 7.5,
+          "details": {
+            "away_bullpen": {
+              "era": 3.94,
+              "whip": 1.13,
+              "k9": 10.4,
+              "blown_saves": 3,
+              "availability": "AVAILABLE"
+            },
+            "home_bullpen": {
+              "era": 3.42,
+              "whip": 1.05,
+              "k9": 10.4,
+              "blown_saves": 3,
+              "availability": "FRESH"
+            }
+          }
+        },
+        "SituationalContext": {
+          "name": "SituationalContext",
+          "away_score": 9.7,
+          "home_score": 10.0,
+          "details": {
+            "away_record": "18-11",
+            "home_record": "14-7",
+            "park_factor": 1.05,
+            "h2h_series": "0-0",
+            "weather": {},
+            "umpire": "TBA",
+            "away_1run_record": "0-0",
+            "home_1run_record": "0-0",
+            "away_trailing_after_6": "0-0",
+            "home_trailing_after_6": "0-0"
+          }
+        },
+        "SabermetricsAnalyzer": {
+          "name": "SabermetricsAnalyzer",
+          "away_score": 9.424,
+          "home_score": 6.238000000000001,
+          "details": {
+            "away_xwoba": 0.36,
+            "home_xwoba": 0.323,
+            "away_xba": 0.282,
+            "home_xba": 0.284,
+            "away_pitcher_xera": 3.15,
+            "home_pitcher_xera": 3.33,
+            "away_pitcher_xfip": 3.46,
+            "home_pitcher_xfip": 3.25,
+            "regression_risk": {
+              "away": "NEUTRAL",
+              "home": "NEUTRAL"
+            }
+          }
+        }
+      },
+      "actual_winner": "home",
+      "actual_total": 9,
+      "actual_away_score": 4,
+      "actual_home_score": 5,
+      "away_starter": {
+        "name": "Pitcher WSH",
+        "team": "WSH",
+        "era": 3.06,
+        "fip": 2.87,
+        "xfip": 3.46,
+        "xera": 3.15,
+        "whip": 1.13,
+        "k9": 8.8,
+        "bb9": 2.5,
+        "last5_era": 2.9,
+        "gb_pct": 0.437
+      },
+      "home_starter": {
+        "name": "Pitcher PHI",
+        "team": "PHI",
+        "era": 3.39,
+        "fip": 3.58,
+        "xfip": 3.25,
+        "xera": 3.33,
+        "whip": 1.18,
+        "k9": 9.4,
+        "bb9": 3.0,
+        "last5_era": 3.05,
+        "gb_pct": 0.546
+      },
+      "away_batting": {
+        "team": "WSH",
+        "team_ops": 0.716,
+        "avg": 0.382,
+        "obp": 0.482,
+        "slg": 0.211,
+        "wrc_plus": 106,
+        "k_pct": 0.216,
+        "bb_pct": 0.06,
+        "hard_hit_pct": 0.431,
+        "runs_per_game": 3.34,
+        "last10_record": "9-12",
+        "xwoba": 0.36,
+        "xba": 0.282
+      },
+      "home_batting": {
+        "team": "PHI",
+        "team_ops": 0.796,
+        "avg": 0.377,
+        "obp": 0.514,
+        "slg": 0.286,
+        "wrc_plus": 107,
+        "k_pct": 0.182,
+        "bb_pct": 0.091,
+        "hard_hit_pct": 0.383,
+        "runs_per_game": 3.67,
+        "last10_record": "9-10",
+        "xwoba": 0.323,
+        "xba": 0.284
+      },
+      "away_bullpen": {
+        "era": 3.94,
+        "whip": 1.13,
+        "k9": 10.4,
+        "blown_saves": 3
+      },
+      "home_bullpen": {
+        "era": 3.42,
+        "whip": 1.05,
+        "k9": 10.4,
+        "blown_saves": 3
+      },
+      "correct": false
+    },
+    {
+      "game_id": "mlb_20251213_CHC_LAA",
+      "date": "2025-12-13",
+      "away_team": "CHC",
+      "home_team": "LAA",
+      "predicted_winner": "away",
+      "predicted_team": "CHC",
+      "win_probability_away": 0.5247735714285714,
+      "win_probability_home": 0.4752264285714286,
+      "confidence": 0.5247735714285714,
+      "predicted_final_score": {
+        "away": 5,
+        "home": 4,
+        "total": 9
+      },
+      "key_swing_factor": "situational",
+      "upset_risk": "HIGH",
+      "composite_scores": {
+        "away": 6.259142857142858,
+        "home": 5.7636714285714294
+      },
+      "factor_scores": {
+        "away": {
+          "pitching": 5.0,
+          "batting": 5.0,
+          "bullpen": 5.5,
+          "situational": 8.414285714285713,
+          "advanced": 5.860000000000001
+        },
+        "home": {
+          "pitching": 5.0,
+          "batting": 5.0,
+          "bullpen": 4.0,
+          "situational": 7.907142857142857,
+          "advanced": 4.888000000000004
+        }
+      },
+      "agent_results": {
+        "GameStateMonitor": {
+          "name": "GameStateMonitor",
+          "away_score": 5.0,
+          "home_score": 5.0,
+          "details": {
+            "current_away_runs": 0,
+            "current_home_runs": 0,
+            "inning": 1,
+            "outs": 0,
+            "runners": [],
+            "leverage_index": 1.0,
+            "live_win_prob_away": 0.5,
+            "live_win_prob_home": 0.5,
+            "bullpen_warming": {}
+          }
+        },
+        "PitcherAnalyzer": {
+          "name": "PitcherAnalyzer",
+          "away_score": 5.0,
+          "home_score": 5.0,
+          "details": {
+            "away_pitcher": {
+              "name": "Pitcher CHC",
+              "2026_era": 4.06,
+              "fip": 4.3,
+              "xfip": 3.92,
+              "whip": 1.28,
+              "k9": 8.8,
+              "last5_era": 3.58
+            },
+            "home_pitcher": {
+              "name": "Pitcher LAA",
+              "2026_era": 4.19,
+              "fip": 4.19,
+              "xfip": 4.07,
+              "whip": 1.3,
+              "k9": 8.9,
+              "last5_era": 3.9
+            }
+          }
+        },
+        "LineupAnalyzer": {
+          "name": "LineupAnalyzer",
+          "away_score": 5.0,
+          "home_score": 5.0,
+          "details": {
+            "away_lineup_count": 0,
+            "home_lineup_count": 0,
+            "away_flags": {
+              "on_fire": [],
+              "ice_cold": [],
+              "owns_pitcher": [],
+              "dominated": []
+            },
+            "home_flags": {
+              "on_fire": [],
+              "ice_cold": [],
+              "owns_pitcher": [],
+              "dominated": []
+            },
+            "away_avg_wrc_plus": 100,
+            "home_avg_wrc_plus": 100,
+            "away_team_ops": 0.75,
+            "home_team_ops": 0.75
+          }
+        },
+        "BullpenAnalyzer": {
+          "name": "BullpenAnalyzer",
+          "away_score": 5.5,
+          "home_score": 4.0,
+          "details": {
+            "away_bullpen": {
+              "era": 3.72,
+              "whip": 1.1,
+              "k9": 10.7,
+              "blown_saves": 6,
+              "availability": "AVAILABLE"
+            },
+            "home_bullpen": {
+              "era": 4.11,
+              "whip": 1.15,
+              "k9": 11.1,
+              "blown_saves": 1,
+              "availability": "PROBABLY_UNAVAILABLE"
+            }
+          }
+        },
+        "SituationalContext": {
+          "name": "SituationalContext",
+          "away_score": 8.414285714285713,
+          "home_score": 7.907142857142857,
+          "details": {
+            "away_record": "12-9",
+            "home_record": "15-13",
+            "park_factor": 1.03,
+            "h2h_series": "0-0",
+            "weather": {},
+            "umpire": "TBA",
+            "away_1run_record": "0-0",
+            "home_1run_record": "0-0",
+            "away_trailing_after_6": "0-0",
+            "home_trailing_after_6": "0-0"
+          }
+        },
+        "SabermetricsAnalyzer": {
+          "name": "SabermetricsAnalyzer",
+          "away_score": 5.860000000000001,
+          "home_score": 4.888000000000004,
+          "details": {
+            "away_xwoba": 0.314,
+            "home_xwoba": 0.332,
+            "away_xba": 0.295,
+            "home_xba": 0.254,
+            "away_pitcher_xera": 3.99,
+            "home_pitcher_xera": 4.05,
+            "away_pitcher_xfip": 3.92,
+            "home_pitcher_xfip": 4.07,
+            "regression_risk": {
+              "away": "NEUTRAL",
+              "home": "NEUTRAL"
+            }
+          }
+        }
+      },
+      "actual_winner": "home",
+      "actual_total": 9,
+      "actual_away_score": 4,
+      "actual_home_score": 5,
+      "away_starter": {
+        "name": "Pitcher CHC",
+        "team": "CHC",
+        "era": 4.06,
+        "fip": 4.3,
+        "xfip": 3.92,
+        "xera": 3.99,
+        "whip": 1.28,
+        "k9": 8.8,
+        "bb9": 2.5,
+        "last5_era": 3.58,
+        "gb_pct": 0.429
+      },
+      "home_starter": {
+        "name": "Pitcher LAA",
+        "team": "LAA",
+        "era": 4.19,
+        "fip": 4.19,
+        "xfip": 4.07,
+        "xera": 4.05,
+        "whip": 1.3,
+        "k9": 8.9,
+        "bb9": 2.8,
+        "last5_era": 3.9,
+        "gb_pct": 0.432
+      },
+      "away_batting": {
+        "team": "CHC",
+        "team_ops": 0.738,
+        "avg": 0.362,
+        "obp": 0.511,
+        "slg": 0.216,
+        "wrc_plus": 93,
+        "k_pct": 0.215,
+        "bb_pct": 0.06,
+        "hard_hit_pct": 0.424,
+        "runs_per_game": 3.33,
+        "last10_record": "18-11",
+        "xwoba": 0.314,
+        "xba": 0.295
+      },
+      "home_batting": {
+        "team": "LAA",
+        "team_ops": 0.786,
+        "avg": 0.413,
+        "obp": 0.528,
+        "slg": 0.247,
+        "wrc_plus": 119,
+        "k_pct": 0.213,
+        "bb_pct": 0.071,
+        "hard_hit_pct": 0.396,
+        "runs_per_game": 3.28,
+        "last10_record": "18-9",
+        "xwoba": 0.332,
+        "xba": 0.254
+      },
+      "away_bullpen": {
+        "era": 3.72,
+        "whip": 1.1,
+        "k9": 10.7,
+        "blown_saves": 6
+      },
+      "home_bullpen": {
+        "era": 4.11,
+        "whip": 1.15,
+        "k9": 11.1,
+        "blown_saves": 1
+      },
+      "correct": false
+    },
+    {
+      "game_id": "mlb_20251210_MIL_CIN",
+      "date": "2025-12-10",
+      "away_team": "MIL",
+      "home_team": "CIN",
+      "predicted_winner": "home",
+      "predicted_team": "CIN",
+      "win_probability_away": 0.4795999999999999,
+      "win_probability_home": 0.5204000000000001,
+      "confidence": 0.5204000000000001,
+      "predicted_final_score": {
+        "away": 5,
+        "home": 5,
+        "total": 10
+      },
+      "key_swing_factor": "advanced",
+      "upset_risk": "HIGH",
+      "composite_scores": {
+        "away": 6.3998,
+        "home": 6.807800000000001
+      },
+      "factor_scores": {
+        "away": {
+          "pitching": 5.0,
+          "batting": 5.0,
+          "bullpen": 4.0,
+          "situational": 6.7,
+          "advanced": 8.973999999999998
+        },
+        "home": {
+          "pitching": 5.0,
+          "batting": 5.0,
+          "bullpen": 4.0,
+          "situational": 9.3,
+          "advanced": 9.064000000000004
+        }
+      },
+      "agent_results": {
+        "GameStateMonitor": {
+          "name": "GameStateMonitor",
+          "away_score": 5.0,
+          "home_score": 5.0,
+          "details": {
+            "current_away_runs": 0,
+            "current_home_runs": 0,
+            "inning": 1,
+            "outs": 0,
+            "runners": [],
+            "leverage_index": 1.0,
+            "live_win_prob_away": 0.5,
+            "live_win_prob_home": 0.5,
+            "bullpen_warming": {}
+          }
+        },
+        "PitcherAnalyzer": {
+          "name": "PitcherAnalyzer",
+          "away_score": 5.0,
+          "home_score": 5.0,
+          "details": {
+            "away_pitcher": {
+              "name": "Pitcher MIL",
+              "2026_era": 3.95,
+              "fip": 3.77,
+              "xfip": 4.0,
+              "whip": 1.27,
+              "k9": 9.3,
+              "last5_era": 3.77
+            },
+            "home_pitcher": {
+              "name": "Pitcher CIN",
+              "2026_era": 4.03,
+              "fip": 4.09,
+              "xfip": 4.05,
+              "whip": 1.28,
+              "k9": 9.8,
+              "last5_era": 4.48
+            }
+          }
+        },
+        "LineupAnalyzer": {
+          "name": "LineupAnalyzer",
+          "away_score": 5.0,
+          "home_score": 5.0,
+          "details": {
+            "away_lineup_count": 0,
+            "home_lineup_count": 0,
+            "away_flags": {
+              "on_fire": [],
+              "ice_cold": [],
+              "owns_pitcher": [],
+              "dominated": []
+            },
+            "home_flags": {
+              "on_fire": [],
+              "ice_cold": [],
+              "owns_pitcher": [],
+              "dominated": []
+            },
+            "away_avg_wrc_plus": 100,
+            "home_avg_wrc_plus": 100,
+            "away_team_ops": 0.75,
+            "home_team_ops": 0.75
+          }
+        },
+        "BullpenAnalyzer": {
+          "name": "BullpenAnalyzer",
+          "away_score": 4.0,
+          "home_score": 4.0,
+          "details": {
+            "away_bullpen": {
+              "era": 4.07,
+              "whip": 1.15,
+              "k9": 11.8,
+              "blown_saves": 3,
+              "availability": "PROBABLY_UNAVAILABLE"
+            },
+            "home_bullpen": {
+              "era": 4.08,
+              "whip": 1.15,
+              "k9": 10.5,
+              "blown_saves": 6,
+              "availability": "PROBABLY_UNAVAILABLE"
+            }
+          }
+        },
+        "SituationalContext": {
+          "name": "SituationalContext",
+          "away_score": 6.7,
+          "home_score": 9.3,
+          "details": {
+            "away_record": "16-14",
+            "home_record": "17-13",
+            "park_factor": 1.04,
+            "h2h_series": "0-0",
+            "weather": {},
+            "umpire": "TBA",
+            "away_1run_record": "0-0",
+            "home_1run_record": "0-0",
+            "away_trailing_after_6": "0-0",
+            "home_trailing_after_6": "0-0"
+          }
+        },
+        "SabermetricsAnalyzer": {
+          "name": "SabermetricsAnalyzer",
+          "away_score": 8.973999999999998,
+          "home_score": 9.064000000000004,
+          "details": {
+            "away_xwoba": 0.351,
+            "home_xwoba": 0.394,
+            "away_xba": 0.287,
+            "home_xba": 0.277,
+            "away_pitcher_xera": 3.98,
+            "home_pitcher_xera": 3.94,
+            "away_pitcher_xfip": 4.0,
+            "home_pitcher_xfip": 4.05,
+            "regression_risk": {
+              "away": "NEUTRAL",
+              "home": "NEUTRAL"
+            }
+          }
+        }
+      },
+      "actual_winner": "home",
+      "actual_total": 9,
+      "actual_away_score": 4,
+      "actual_home_score": 5,
+      "away_starter": {
+        "name": "Pitcher MIL",
+        "team": "MIL",
+        "era": 3.95,
+        "fip": 3.77,
+        "xfip": 4.0,
+        "xera": 3.98,
+        "whip": 1.27,
+        "k9": 9.3,
+        "bb9": 2.3,
+        "last5_era": 3.77,
+        "gb_pct": 0.401
+      },
+      "home_starter": {
+        "name": "Pitcher CIN",
+        "team": "CIN",
+        "era": 4.03,
+        "fip": 4.09,
+        "xfip": 4.05,
+        "xera": 3.94,
+        "whip": 1.28,
+        "k9": 9.8,
+        "bb9": 2.6,
+        "last5_era": 4.48,
+        "gb_pct": 0.481
+      },
+      "away_batting": {
+        "team": "MIL",
+        "team_ops": 0.746,
+        "avg": 0.363,
+        "obp": 0.49,
+        "slg": 0.236,
+        "wrc_plus": 100,
+        "k_pct": 0.225,
+        "bb_pct": 0.088,
+        "hard_hit_pct": 0.385,
+        "runs_per_game": 2.98,
+        "last10_record": "8-7",
+        "xwoba": 0.351,
+        "xba": 0.287
+      },
+      "home_batting": {
+        "team": "CIN",
+        "team_ops": 0.693,
+        "avg": 0.355,
+        "obp": 0.471,
+        "slg": 0.245,
+        "wrc_plus": 94,
+        "k_pct": 0.216,
+        "bb_pct": 0.06,
+        "hard_hit_pct": 0.358,
+        "runs_per_game": 3.47,
+        "last10_record": "16-7",
+        "xwoba": 0.394,
+        "xba": 0.277
+      },
+      "away_bullpen": {
+        "era": 4.07,
+        "whip": 1.15,
+        "k9": 11.8,
+        "blown_saves": 3
+      },
+      "home_bullpen": {
+        "era": 4.08,
+        "whip": 1.15,
+        "k9": 10.5,
+        "blown_saves": 6
+      },
+      "correct": true
+    },
+    {
+      "game_id": "mlb_20251215_KC_TOR",
+      "date": "2025-12-15",
+      "away_team": "KC",
+      "home_team": "TOR",
+      "predicted_winner": "home",
+      "predicted_team": "TOR",
+      "win_probability_away": 0.4854899999999999,
+      "win_probability_home": 0.51451,
+      "confidence": 0.51451,
+      "predicted_final_score": {
+        "away": 4,
+        "home": 4,
+        "total": 8
+      },
+      "key_swing_factor": "situational",
+      "upset_risk": "HIGH",
+      "composite_scores": {
+        "away": 5.691400000000001,
+        "home": 5.981600000000002
+      },
+      "factor_scores": {
+        "away": {
+          "pitching": 5.0,
+          "batting": 5.0,
+          "bullpen": 4.0,
+          "situational": 6.033333333333332,
+          "advanced": 5.932000000000005
+        },
+        "home": {
+          "pitching": 5.0,
+          "batting": 5.0,
+          "bullpen": 5.5,
+          "situational": 6.3,
+          "advanced": 6.058000000000005
+        }
+      },
+      "agent_results": {
+        "GameStateMonitor": {
+          "name": "GameStateMonitor",
+          "away_score": 5.0,
+          "home_score": 5.0,
+          "details": {
+            "current_away_runs": 0,
+            "current_home_runs": 0,
+            "inning": 1,
+            "outs": 0,
+            "runners": [],
+            "leverage_index": 1.0,
+            "live_win_prob_away": 0.5,
+            "live_win_prob_home": 0.5,
+            "bullpen_warming": {}
+          }
+        },
+        "PitcherAnalyzer": {
+          "name": "PitcherAnalyzer",
+          "away_score": 5.0,
+          "home_score": 5.0,
+          "details": {
+            "away_pitcher": {
+              "name": "Pitcher KC",
+              "2026_era": 3.56,
+              "fip": 3.82,
+              "xfip": 3.49,
+              "whip": 1.21,
+              "k9": 9.9,
+              "last5_era": 2.92
+            },
+            "home_pitcher": {
+              "name": "Pitcher TOR",
+              "2026_era": 4.08,
+              "fip": 3.96,
+              "xfip": 4.32,
+              "whip": 1.29,
+              "k9": 8.9,
+              "last5_era": 3.87
+            }
+          }
+        },
+        "LineupAnalyzer": {
+          "name": "LineupAnalyzer",
+          "away_score": 5.0,
+          "home_score": 5.0,
+          "details": {
+            "away_lineup_count": 0,
+            "home_lineup_count": 0,
+            "away_flags": {
+              "on_fire": [],
+              "ice_cold": [],
+              "owns_pitcher": [],
+              "dominated": []
+            },
+            "home_flags": {
+              "on_fire": [],
+              "ice_cold": [],
+              "owns_pitcher": [],
+              "dominated": []
+            },
+            "away_avg_wrc_plus": 100,
+            "home_avg_wrc_plus": 100,
+            "away_team_ops": 0.75,
+            "home_team_ops": 0.75
+          }
+        },
+        "BullpenAnalyzer": {
+          "name": "BullpenAnalyzer",
+          "away_score": 4.0,
+          "home_score": 5.5,
+          "details": {
+            "away_bullpen": {
+              "era": 4.05,
+              "whip": 1.15,
+              "k9": 9.1,
+              "blown_saves": 3,
+              "availability": "PROBABLY_UNAVAILABLE"
+            },
+            "home_bullpen": {
+              "era": 3.75,
+              "whip": 1.1,
+              "k9": 9.9,
+              "blown_saves": 2,
+              "availability": "AVAILABLE"
+            }
+          }
+        },
+        "SituationalContext": {
+          "name": "SituationalContext",
+          "away_score": 6.033333333333332,
+          "home_score": 6.3,
+          "details": {
+            "away_record": "14-13",
+            "home_record": "9-9",
+            "park_factor": 1.02,
+            "h2h_series": "0-0",
+            "weather": {},
+            "umpire": "TBA",
+            "away_1run_record": "0-0",
+            "home_1run_record": "0-0",
+            "away_trailing_after_6": "0-0",
+            "home_trailing_after_6": "0-0"
+          }
+        },
+        "SabermetricsAnalyzer": {
+          "name": "SabermetricsAnalyzer",
+          "away_score": 5.932000000000005,
+          "home_score": 6.058000000000005,
+          "details": {
+            "away_xwoba": 0.334,
+            "home_xwoba": 0.341,
+            "away_xba": 0.266,
+            "home_xba": 0.259,
+            "away_pitcher_xera": 3.55,
+            "home_pitcher_xera": 4.26,
+            "away_pitcher_xfip": 3.49,
+            "home_pitcher_xfip": 4.32,
+            "regression_risk": {
+              "away": "NEUTRAL",
+              "home": "NEUTRAL"
+            }
+          }
+        }
+      },
+      "actual_winner": "home",
+      "actual_total": 15,
+      "actual_away_score": 7,
+      "actual_home_score": 8,
+      "away_starter": {
+        "name": "Pitcher KC",
+        "team": "KC",
+        "era": 3.56,
+        "fip": 3.82,
+        "xfip": 3.49,
+        "xera": 3.55,
+        "whip": 1.21,
+        "k9": 9.9,
+        "bb9": 1.9,
+        "last5_era": 2.92,
+        "gb_pct": 0.508
+      },
+      "home_starter": {
+        "name": "Pitcher TOR",
+        "team": "TOR",
+        "era": 4.08,
+        "fip": 3.96,
+        "xfip": 4.32,
+        "xera": 4.26,
+        "whip": 1.29,
+        "k9": 8.9,
+        "bb9": 2.9,
+        "last5_era": 3.87,
+        "gb_pct": 0.541
+      },
+      "away_batting": {
+        "team": "KC",
+        "team_ops": 0.792,
+        "avg": 0.401,
+        "obp": 0.515,
+        "slg": 0.271,
+        "wrc_plus": 102,
+        "k_pct": 0.181,
+        "bb_pct": 0.068,
+        "hard_hit_pct": 0.43,
+        "runs_per_game": 3.55,
+        "last10_record": "16-12",
+        "xwoba": 0.334,
+        "xba": 0.266
+      },
+      "home_batting": {
+        "team": "TOR",
+        "team_ops": 0.72,
+        "avg": 0.355,
+        "obp": 0.46,
+        "slg": 0.271,
+        "wrc_plus": 92,
+        "k_pct": 0.211,
+        "bb_pct": 0.086,
+        "hard_hit_pct": 0.365,
+        "runs_per_game": 3.2,
+        "last10_record": "10-14",
+        "xwoba": 0.341,
+        "xba": 0.259
+      },
+      "away_bullpen": {
+        "era": 4.05,
+        "whip": 1.15,
+        "k9": 9.1,
+        "blown_saves": 3
+      },
+      "home_bullpen": {
+        "era": 3.75,
+        "whip": 1.1,
+        "k9": 9.9,
+        "blown_saves": 2
+      },
+      "correct": true
+    },
+    {
+      "game_id": "mlb_20251216_PHI_COL",
+      "date": "2025-12-16",
+      "away_team": "PHI",
+      "home_team": "COL",
+      "predicted_winner": "away",
+      "predicted_team": "PHI",
+      "win_probability_away": 0.5405800000000001,
+      "win_probability_home": 0.45941999999999994,
+      "confidence": 0.5405800000000001,
+      "predicted_final_score": {
+        "away": 5,
+        "home": 4,
+        "total": 9
+      },
+      "key_swing_factor": "situational",
+      "upset_risk": "HIGH",
+      "composite_scores": {
+        "away": 6.153600000000001,
+        "home": 5.3420000000000005
+      },
+      "factor_scores": {
+        "away": {
+          "pitching": 7.0,
+          "batting": 5.0,
+          "bullpen": 5.5,
+          "situational": 9.7,
+          "advanced": 2.3680000000000017
+        },
+        "home": {
+          "pitching": 5.0,
+          "batting": 5.0,
+          "bullpen": 4.0,
+          "situational": 6.8,
+          "advanced": 3.610000000000003
+        }
+      },
+      "agent_results": {
+        "GameStateMonitor": {
+          "name": "GameStateMonitor",
+          "away_score": 5.0,
+          "home_score": 5.0,
+          "details": {
+            "current_away_runs": 0,
+            "current_home_runs": 0,
+            "inning": 1,
+            "outs": 0,
+            "runners": [],
+            "leverage_index": 1.0,
+            "live_win_prob_away": 0.5,
+            "live_win_prob_home": 0.5,
+            "bullpen_warming": {}
+          }
+        },
+        "PitcherAnalyzer": {
+          "name": "PitcherAnalyzer",
+          "away_score": 7.0,
+          "home_score": 5.0,
+          "details": {
+            "away_pitcher": {
+              "name": "Pitcher PHI",
+              "2026_era": 3.24,
+              "fip": 3.18,
+              "xfip": 3.03,
+              "whip": 1.16,
+              "k9": 9.7,
+              "last5_era": 3.41
+            },
+            "home_pitcher": {
+              "name": "Pitcher COL",
+              "2026_era": 3.78,
+              "fip": 3.31,
+              "xfip": 4.34,
+              "whip": 1.24,
+              "k9": 9.2,
+              "last5_era": 3.88
+            }
+          }
+        },
+        "LineupAnalyzer": {
+          "name": "LineupAnalyzer",
+          "away_score": 5.0,
+          "home_score": 5.0,
+          "details": {
+            "away_lineup_count": 0,
+            "home_lineup_count": 0,
+            "away_flags": {
+              "on_fire": [],
+              "ice_cold": [],
+              "owns_pitcher": [],
+              "dominated": []
+            },
+            "home_flags": {
+              "on_fire": [],
+              "ice_cold": [],
+              "owns_pitcher": [],
+              "dominated": []
+            },
+            "away_avg_wrc_plus": 100,
+            "home_avg_wrc_plus": 100,
+            "away_team_ops": 0.75,
+            "home_team_ops": 0.75
+          }
+        },
+        "BullpenAnalyzer": {
+          "name": "BullpenAnalyzer",
+          "away_score": 5.5,
+          "home_score": 4.0,
+          "details": {
+            "away_bullpen": {
+              "era": 3.75,
+              "whip": 1.1,
+              "k9": 10.1,
+              "blown_saves": 5,
+              "availability": "AVAILABLE"
+            },
+            "home_bullpen": {
+              "era": 4.15,
+              "whip": 1.16,
+              "k9": 8.5,
+              "blown_saves": 5,
+              "availability": "PROBABLY_UNAVAILABLE"
+            }
+          }
+        },
+        "SituationalContext": {
+          "name": "SituationalContext",
+          "away_score": 9.7,
+          "home_score": 6.8,
+          "details": {
+            "away_record": "18-9",
+            "home_record": "9-9",
+            "park_factor": 1.25,
+            "h2h_series": "0-0",
+            "weather": {},
+            "umpire": "TBA",
+            "away_1run_record": "0-0",
+            "home_1run_record": "0-0",
+            "away_trailing_after_6": "0-0",
+            "home_trailing_after_6": "0-0"
+          }
+        },
+        "SabermetricsAnalyzer": {
+          "name": "SabermetricsAnalyzer",
+          "away_score": 2.3680000000000017,
+          "home_score": 3.610000000000003,
+          "details": {
+            "away_xwoba": 0.3,
+            "home_xwoba": 0.313,
+            "away_xba": 0.259,
+            "home_xba": 0.26,
+            "away_pitcher_xera": 3.36,
+            "home_pitcher_xera": 3.65,
+            "away_pitcher_xfip": 3.03,
+            "home_pitcher_xfip": 4.34,
+            "regression_risk": {
+              "away": "NEUTRAL",
+              "home": "NEUTRAL"
+            }
+          }
+        }
+      },
+      "actual_winner": "home",
+      "actual_total": 7,
+      "actual_away_score": 3,
+      "actual_home_score": 4,
+      "away_starter": {
+        "name": "Pitcher PHI",
+        "team": "PHI",
+        "era": 3.24,
+        "fip": 3.18,
+        "xfip": 3.03,
+        "xera": 3.36,
+        "whip": 1.16,
+        "k9": 9.7,
+        "bb9": 2.2,
+        "last5_era": 3.41,
+        "gb_pct": 0.5
+      },
+      "home_starter": {
+        "name": "Pitcher COL",
+        "team": "COL",
+        "era": 3.78,
+        "fip": 3.31,
+        "xfip": 4.34,
+        "xera": 3.65,
+        "whip": 1.24,
+        "k9": 9.2,
+        "bb9": 2.3,
+        "last5_era": 3.88,
+        "gb_pct": 0.435
+      },
+      "away_batting": {
+        "team": "PHI",
+        "team_ops": 0.729,
+        "avg": 0.363,
+        "obp": 0.437,
+        "slg": 0.287,
+        "wrc_plus": 94,
+        "k_pct": 0.201,
+        "bb_pct": 0.07,
+        "hard_hit_pct": 0.409,
+        "runs_per_game": 3.46,
+        "last10_record": "9-9",
+        "xwoba": 0.3,
+        "xba": 0.259
+      },
+      "home_batting": {
+        "team": "COL",
+        "team_ops": 0.771,
+        "avg": 0.399,
+        "obp": 0.518,
+        "slg": 0.257,
+        "wrc_plus": 107,
+        "k_pct": 0.203,
+        "bb_pct": 0.095,
+        "hard_hit_pct": 0.425,
+        "runs_per_game": 3.42,
+        "last10_record": "9-6",
+        "xwoba": 0.313,
+        "xba": 0.26
+      },
+      "away_bullpen": {
+        "era": 3.75,
+        "whip": 1.1,
+        "k9": 10.1,
+        "blown_saves": 5
+      },
+      "home_bullpen": {
+        "era": 4.15,
+        "whip": 1.16,
+        "k9": 8.5,
+        "blown_saves": 5
+      },
+      "correct": false
+    },
+    {
+      "game_id": "mlb_20251214_LAD_CIN",
+      "date": "2025-12-14",
+      "away_team": "LAD",
+      "home_team": "CIN",
+      "predicted_winner": "home",
+      "predicted_team": "CIN",
+      "win_probability_away": 0.46340000000000003,
+      "win_probability_home": 0.5366,
+      "confidence": 0.5366,
+      "predicted_final_score": {
+        "away": 5,
+        "home": 6,
+        "total": 11
+      },
+      "key_swing_factor": "situational",
+      "upset_risk": "HIGH",
+      "composite_scores": {
+        "away": 6.699000000000002,
+        "home": 7.431000000000001
+      },
+      "factor_scores": {
+        "away": {
+          "pitching": 7.0,
+          "batting": 5.0,
+          "bullpen": 4.0,
+          "situational": 9.7,
+          "advanced": 6.220000000000005
+        },
+        "home": {
+          "pitching": 7.0,
+          "batting": 5.0,
+          "bullpen": 7.5,
+          "situational": 10.0,
+          "advanced": 7.03
+        }
+      },
+      "agent_results": {
+        "GameStateMonitor": {
+          "name": "GameStateMonitor",
+          "away_score": 5.0,
+          "home_score": 5.0,
+          "details": {
+            "current_away_runs": 0,
+            "current_home_runs": 0,
+            "inning": 1,
+            "outs": 0,
+            "runners": [],
+            "leverage_index": 1.0,
+            "live_win_prob_away": 0.5,
+            "live_win_prob_home": 0.5,
+            "bullpen_warming": {}
+          }
+        },
+        "PitcherAnalyzer": {
+          "name": "PitcherAnalyzer",
+          "away_score": 7.0,
+          "home_score": 7.0,
+          "details": {
+            "away_pitcher": {
+              "name": "Pitcher LAD",
+              "2026_era": 3.39,
+              "fip": 3.21,
+              "xfip": 3.4,
+              "whip": 1.18,
+              "k9": 9.8,
+              "last5_era": 3.75
+            },
+            "home_pitcher": {
+              "name": "Pitcher CIN",
+              "2026_era": 2.58,
+              "fip": 2.47,
+              "xfip": 2.66,
+              "whip": 1.06,
+              "k9": 10.5,
+              "last5_era": 2.97
+            }
+          }
+        },
+        "LineupAnalyzer": {
+          "name": "LineupAnalyzer",
+          "away_score": 5.0,
+          "home_score": 5.0,
+          "details": {
+            "away_lineup_count": 0,
+            "home_lineup_count": 0,
+            "away_flags": {
+              "on_fire": [],
+              "ice_cold": [],
+              "owns_pitcher": [],
+              "dominated": []
+            },
+            "home_flags": {
+              "on_fire": [],
+              "ice_cold": [],
+              "owns_pitcher": [],
+              "dominated": []
+            },
+            "away_avg_wrc_plus": 100,
+            "home_avg_wrc_plus": 100,
+            "away_team_ops": 0.75,
+            "home_team_ops": 0.75
+          }
+        },
+        "BullpenAnalyzer": {
+          "name": "BullpenAnalyzer",
+          "away_score": 4.0,
+          "home_score": 7.5,
+          "details": {
+            "away_bullpen": {
+              "era": 4.13,
+              "whip": 1.16,
+              "k9": 9.0,
+              "blown_saves": 2,
+              "availability": "PROBABLY_UNAVAILABLE"
+            },
+            "home_bullpen": {
+              "era": 3.47,
+              "whip": 1.06,
+              "k9": 8.6,
+              "blown_saves": 6,
+              "availability": "FRESH"
+            }
+          }
+        },
+        "SituationalContext": {
+          "name": "SituationalContext",
+          "away_score": 9.7,
+          "home_score": 10.0,
+          "details": {
+            "away_record": "17-8",
+            "home_record": "11-6",
+            "park_factor": 1.04,
+            "h2h_series": "0-0",
+            "weather": {},
+            "umpire": "TBA",
+            "away_1run_record": "0-0",
+            "home_1run_record": "0-0",
+            "away_trailing_after_6": "0-0",
+            "home_trailing_after_6": "0-0"
+          }
+        },
+        "SabermetricsAnalyzer": {
+          "name": "SabermetricsAnalyzer",
+          "away_score": 6.220000000000005,
+          "home_score": 7.03,
+          "details": {
+            "away_xwoba": 0.342,
+            "home_xwoba": 0.351,
+            "away_xba": 0.26,
+            "home_xba": 0.26,
+            "away_pitcher_xera": 3.17,
+            "home_pitcher_xera": 2.61,
+            "away_pitcher_xfip": 3.4,
+            "home_pitcher_xfip": 2.66,
+            "regression_risk": {
+              "away": "NEUTRAL",
+              "home": "NEUTRAL"
+            }
+          }
+        }
+      },
+      "actual_winner": "home",
+      "actual_total": 9,
+      "actual_away_score": 4,
+      "actual_home_score": 5,
+      "away_starter": {
+        "name": "Pitcher LAD",
+        "team": "LAD",
+        "era": 3.39,
+        "fip": 3.21,
+        "xfip": 3.4,
+        "xera": 3.17,
+        "whip": 1.18,
+        "k9": 9.8,
+        "bb9": 2.5,
+        "last5_era": 3.75,
+        "gb_pct": 0.534
+      },
+      "home_starter": {
+        "name": "Pitcher CIN",
+        "team": "CIN",
+        "era": 2.58,
+        "fip": 2.47,
+        "xfip": 2.66,
+        "xera": 2.61,
+        "whip": 1.06,
+        "k9": 10.5,
+        "bb9": 2.1,
+        "last5_era": 2.97,
+        "gb_pct": 0.409
+      },
+      "away_batting": {
+        "team": "LAD",
+        "team_ops": 0.702,
+        "avg": 0.355,
+        "obp": 0.42,
+        "slg": 0.323,
+        "wrc_plus": 95,
+        "k_pct": 0.185,
+        "bb_pct": 0.07,
+        "hard_hit_pct": 0.444,
+        "runs_per_game": 3.27,
+        "last10_record": "14-14",
+        "xwoba": 0.342,
+        "xba": 0.26
+      },
+      "home_batting": {
+        "team": "CIN",
+        "team_ops": 0.727,
+        "avg": 0.345,
+        "obp": 0.489,
+        "slg": 0.259,
+        "wrc_plus": 101,
+        "k_pct": 0.206,
+        "bb_pct": 0.073,
+        "hard_hit_pct": 0.367,
+        "runs_per_game": 3.16,
+        "last10_record": "15-8",
+        "xwoba": 0.351,
+        "xba": 0.26
+      },
+      "away_bullpen": {
+        "era": 4.13,
+        "whip": 1.16,
+        "k9": 9.0,
+        "blown_saves": 2
+      },
+      "home_bullpen": {
+        "era": 3.47,
+        "whip": 1.06,
+        "k9": 8.6,
+        "blown_saves": 6
+      },
+      "correct": true
+    },
+    {
+      "game_id": "mlb_20251217_MIN_PIT",
+      "date": "2025-12-17",
+      "away_team": "MIN",
+      "home_team": "PIT",
+      "predicted_winner": "home",
+      "predicted_team": "PIT",
+      "win_probability_away": 0.42227000000000003,
+      "win_probability_home": 0.57773,
+      "confidence": 0.57773,
+      "predicted_final_score": {
+        "away": 4,
+        "home": 5,
+        "total": 9
+      },
+      "key_swing_factor": "situational",
+      "upset_risk": "HIGH",
+      "composite_scores": {
+        "away": 5.269800000000002,
+        "home": 6.824400000000002
+      },
+      "factor_scores": {
+        "away": {
+          "pitching": 7.0,
+          "batting": 5.0,
+          "bullpen": 5.5,
+          "situational": 1.0,
+          "advanced": 4.474000000000004
+        },
+        "home": {
+          "pitching": 7.0,
+          "batting": 5.0,
+          "bullpen": 5.5,
+          "situational": 6.3,
+          "advanced": 8.272000000000002
+        }
+      },
+      "agent_results": {
+        "GameStateMonitor": {
+          "name": "GameStateMonitor",
+          "away_score": 5.0,
+          "home_score": 5.0,
+          "details": {
+            "current_away_runs": 0,
+            "current_home_runs": 0,
+            "inning": 1,
+            "outs": 0,
+            "runners": [],
+            "leverage_index": 1.0,
+            "live_win_prob_away": 0.5,
+            "live_win_prob_home": 0.5,
+            "bullpen_warming": {}
+          }
+        },
+        "PitcherAnalyzer": {
+          "name": "PitcherAnalyzer",
+          "away_score": 7.0,
+          "home_score": 7.0,
+          "details": {
+            "away_pitcher": {
+              "name": "Pitcher MIN",
+              "2026_era": 2.62,
+              "fip": 2.48,
+              "xfip": 2.58,
+              "whip": 1.07,
+              "k9": 10.4,
+              "last5_era": 2.64
+            },
+            "home_pitcher": {
+              "name": "Pitcher PIT",
+              "2026_era": 3.43,
+              "fip": 3.59,
+              "xfip": 3.49,
+              "whip": 1.19,
+              "k9": 10.4,
+              "last5_era": 3.04
+            }
+          }
+        },
+        "LineupAnalyzer": {
+          "name": "LineupAnalyzer",
+          "away_score": 5.0,
+          "home_score": 5.0,
+          "details": {
+            "away_lineup_count": 0,
+            "home_lineup_count": 0,
+            "away_flags": {
+              "on_fire": [],
+              "ice_cold": [],
+              "owns_pitcher": [],
+              "dominated": []
+            },
+            "home_flags": {
+              "on_fire": [],
+              "ice_cold": [],
+              "owns_pitcher": [],
+              "dominated": []
+            },
+            "away_avg_wrc_plus": 100,
+            "home_avg_wrc_plus": 100,
+            "away_team_ops": 0.75,
+            "home_team_ops": 0.75
+          }
+        },
+        "BullpenAnalyzer": {
+          "name": "BullpenAnalyzer",
+          "away_score": 5.5,
+          "home_score": 5.5,
+          "details": {
+            "away_bullpen": {
+              "era": 3.62,
+              "whip": 1.08,
+              "k9": 11.3,
+              "blown_saves": 5,
+              "availability": "AVAILABLE"
+            },
+            "home_bullpen": {
+              "era": 3.78,
+              "whip": 1.1,
+              "k9": 9.0,
+              "blown_saves": 0,
+              "availability": "AVAILABLE"
+            }
+          }
+        },
+        "SituationalContext": {
+          "name": "SituationalContext",
+          "away_score": 1.0,
+          "home_score": 6.3,
+          "details": {
+            "away_record": "8-14",
+            "home_record": "14-14",
+            "park_factor": 0.99,
+            "h2h_series": "0-0",
+            "weather": {},
+            "umpire": "TBA",
+            "away_1run_record": "0-0",
+            "home_1run_record": "0-0",
+            "away_trailing_after_6": "0-0",
+            "home_trailing_after_6": "0-0"
+          }
+        },
+        "SabermetricsAnalyzer": {
+          "name": "SabermetricsAnalyzer",
+          "away_score": 4.474000000000004,
+          "home_score": 8.272000000000002,
+          "details": {
+            "away_xwoba": 0.325,
+            "home_xwoba": 0.362,
+            "away_xba": 0.257,
+            "home_xba": 0.266,
+            "away_pitcher_xera": 2.43,
+            "home_pitcher_xera": 3.41,
+            "away_pitcher_xfip": 2.58,
+            "home_pitcher_xfip": 3.49,
+            "regression_risk": {
+              "away": "NEUTRAL",
+              "home": "NEUTRAL"
+            }
+          }
+        }
+      },
+      "actual_winner": "home",
+      "actual_total": 9,
+      "actual_away_score": 4,
+      "actual_home_score": 5,
+      "away_starter": {
+        "name": "Pitcher MIN",
+        "team": "MIN",
+        "era": 2.62,
+        "fip": 2.48,
+        "xfip": 2.58,
+        "xera": 2.43,
+        "whip": 1.07,
+        "k9": 10.4,
+        "bb9": 2.2,
+        "last5_era": 2.64,
+        "gb_pct": 0.443
+      },
+      "home_starter": {
+        "name": "Pitcher PIT",
+        "team": "PIT",
+        "era": 3.43,
+        "fip": 3.59,
+        "xfip": 3.49,
+        "xera": 3.41,
+        "whip": 1.19,
+        "k9": 10.4,
+        "bb9": 2.0,
+        "last5_era": 3.04,
+        "gb_pct": 0.43
+      },
+      "away_batting": {
+        "team": "MIN",
+        "team_ops": 0.784,
+        "avg": 0.399,
+        "obp": 0.535,
+        "slg": 0.253,
+        "wrc_plus": 106,
+        "k_pct": 0.204,
+        "bb_pct": 0.07,
+        "hard_hit_pct": 0.432,
+        "runs_per_game": 3.89,
+        "last10_record": "15-10",
+        "xwoba": 0.325,
+        "xba": 0.257
+      },
+      "home_batting": {
+        "team": "PIT",
+        "team_ops": 0.765,
+        "avg": 0.348,
+        "obp": 0.515,
+        "slg": 0.253,
+        "wrc_plus": 98,
+        "k_pct": 0.206,
+        "bb_pct": 0.081,
+        "hard_hit_pct": 0.446,
+        "runs_per_game": 3.68,
+        "last10_record": "17-6",
+        "xwoba": 0.362,
+        "xba": 0.266
+      },
+      "away_bullpen": {
+        "era": 3.62,
+        "whip": 1.08,
+        "k9": 11.3,
+        "blown_saves": 5
+      },
+      "home_bullpen": {
+        "era": 3.78,
+        "whip": 1.1,
+        "k9": 9.0,
+        "blown_saves": 0
+      },
+      "correct": true
+    }
+  ],
+  "count": 10
+}

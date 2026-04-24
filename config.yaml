@@ -1,0 +1,87 @@
+# MLB Predictor Configuration
+
+# Factor weights (must sum to 1.0)
+# Original 6-agent baseline weights
+weights:
+  pitching: 0.20
+  batting: 0.20
+  bullpen: 0.15
+  matchups: 0.10
+  situational: 0.15
+  advanced: 0.20
+
+# Data sources - REAL DATA INTEGRATIONS
+# The bot now fetches actual data from these sources with graceful fallbacks
+data_sources:
+  # ESPN API - Live games, lineups, scores, box scores
+  espn_api: "https://site.api.espn.com/apis/site/v2/sports/baseball/mlb"
+  espn_scoreboard: "https://www.espn.com/mlb"
+
+  # Baseball Reference - Season stats, game logs, park factors, historical data
+  baseball_reference: "https://www.baseball-reference.com"
+
+  # FanGraphs - Advanced metrics (xwOBA, xERA, FIP, etc.)
+  fangraphs: "https://www.fangraphs.com"
+  fangraphs_api: "https://www.fangraphs.com/api/leaders"
+
+  # Baseball Savant/Statcast - Pitch-level data, expected stats
+  statcast: "https://baseballsavant.mlb.com"
+
+  # MLB.com - Injury reports, real-time lineups
+  mlb_com: "https://www.mlb.com"
+
+  # Weather API - Game conditions (set WEATHER_API_KEY env var for real data)
+  weather_api: "https://api.openweathermap.org/data/2.5/weather"
+
+# Data fetching strategy
+data_fetching:
+  # Parallel fetching for speed
+  parallel_requests: true
+
+  # Timeout for API requests (seconds)
+  request_timeout: 10
+
+  # Graceful degradation: use cached data if API fails
+  fallback_to_cache: true
+
+  # For missing data, use intelligent defaults
+  use_defaults: true
+
+  # Retry failed requests
+  max_retries: 2
+  retry_delay: 1
+
+# Backtest parameters
+backtest:
+  num_historical_games: 50
+  parallel_workers: 10
+  optimize_weights: true
+  optimization_method: "grid_search"  # grid_search or bayesian
+
+# Confidence thresholds
+confidence:
+  min_threshold: 0.50
+  high_threshold: 0.75
+  buckets:
+    - [0.50, 0.60]
+    - [0.60, 0.70]
+    - [0.70, 0.80]
+    - [0.80, 0.90]
+    - [0.90, 1.00]
+
+# Betting simulation
+betting:
+  juice: -110
+  unit_size: 100
+  kelly_fraction: 0.25
+
+# Logging
+logging:
+  level: "INFO"
+  output_dir: "./data/results"
+
+# Cache settings
+cache:
+  enabled: true
+  ttl_hours: 24
+  directory: "./data/.cache"
